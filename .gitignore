@@ -16,7 +16,9 @@ data/
 models/
 evidence/
 generated-images/
-# External source is acquired separately; see PUBLICATION.md.
+# Historical research and its original artifacts remain local.
+/archive/
+# Historical RCA external-source paths remain excluded.
 research/mlp_prerequisites/eadro_model.py
 research/mlp_prerequisites/eadro_corrected_model.py
 research/baselines/reference/

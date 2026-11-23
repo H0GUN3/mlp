@@ -1,8 +1,0 @@
-{
-  "include": ["analyze_horizon.py", "test_analyze_horizon.py"],
-  "pythonVersion": "3.8",
-  "pythonPlatform": "Linux",
-  "typeCheckingMode": "basic",
-  "reportMissingImports": false,
-  "reportMissingTypeStubs": false
-}
