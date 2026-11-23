@@ -1,0 +1,12 @@
+{
+  "include": ["profile_stages.py"],
+  "extraPaths": [
+    "../catch_efficiency_20261020",
+    "../catch_efficiency_20261020/vendor/CATCH",
+    "/home/gnho1236/.local/lib/python3.10/site-packages"
+  ],
+  "venvPath": "../catch_efficiency_20261020",
+  "venv": "environment",
+  "pythonVersion": "3.10",
+  "typeCheckingMode": "basic"
+}

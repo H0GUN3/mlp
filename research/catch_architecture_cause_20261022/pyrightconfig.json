@@ -1,0 +1,16 @@
+{
+  "include": ["*.py"],
+  "extraPaths": [
+    "../catch_efficiency_20261020",
+    "../catch_baseline_reproduction_20261021",
+    "../catch_affine_fusion_20261020",
+    "../catch_calit2_transfer_20261022",
+    "../catch_efficiency_20261020/vendor/CATCH",
+    "../catch_efficiency_20261020/vendor/CATCH/ts_benchmark/evaluation/metrics",
+    "/home/gnho1236/.local/lib/python3.10/site-packages"
+  ],
+  "venvPath": "../catch_efficiency_20261020",
+  "venv": "environment",
+  "pythonVersion": "3.10",
+  "typeCheckingMode": "basic"
+}

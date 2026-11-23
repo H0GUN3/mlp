@@ -1,0 +1,4 @@
+__pycache__/
+data/
+results/*/checkpoint.pt
+results/*/OUTPUTS.npz

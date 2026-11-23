@@ -1,0 +1,7 @@
+environment/
+vendor/
+data/
+__pycache__/
+results/*.pt
+results/*.npy
+results/*.npz

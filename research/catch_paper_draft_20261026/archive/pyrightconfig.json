@@ -1,0 +1,6 @@
+{
+  "include": ["build_formatted_paper.py", "build_v5_comparison_figures.py", "build_detection_sd_figure.py"],
+  "venvPath": "../..",
+  "venv": ".venv-eadro",
+  "pythonVersion": "3.8"
+}

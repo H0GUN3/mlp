@@ -1,0 +1,16 @@
+{
+  "include": [
+    "fusion.py", "test_fusion.py", "run_check.py", "verify_results.py",
+    "analyse_failure.py", "quality_run.py", "test_quality.py", "quality_verify.py"
+  ],
+  "extraPaths": [
+    "../catch_efficiency_20261020",
+    "../catch_efficiency_20261020/vendor/CATCH",
+    "../catch_efficiency_20261020/vendor/CATCH/ts_benchmark/evaluation/metrics",
+    "/home/gnho1236/.local/lib/python3.10/site-packages"
+  ],
+  "venvPath": "../catch_efficiency_20261020",
+  "venv": "environment",
+  "pythonVersion": "3.10",
+  "typeCheckingMode": "basic"
+}

@@ -1,0 +1,12 @@
+{
+  "include": ["optimized.py", "experiment.py", "test_optimized.py", "verify.py"],
+  "exclude": ["vendor", "environment", "data", "results"],
+  "extraPaths": [
+    "vendor/CATCH",
+    "/home/gnho1236/.local/lib/python3.10/site-packages"
+  ],
+  "venvPath": ".",
+  "venv": "environment",
+  "pythonVersion": "3.10",
+  "typeCheckingMode": "basic"
+}

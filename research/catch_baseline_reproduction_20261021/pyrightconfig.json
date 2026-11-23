@@ -1,0 +1,13 @@
+{
+  "include": ["fetch_unit.py", "test_fetch.py", "reproduce.py", "test_protocol.py", "verify.py", "audit_source_labels.py"],
+  "extraPaths": [
+    "../catch_efficiency_20261020",
+    "../catch_efficiency_20261020/vendor/CATCH",
+    "../catch_efficiency_20261020/vendor/CATCH/ts_benchmark/evaluation/metrics",
+    "/home/gnho1236/.local/lib/python3.10/site-packages"
+  ],
+  "venvPath": "../catch_efficiency_20261020",
+  "venv": "environment",
+  "pythonVersion": "3.10",
+  "typeCheckingMode": "basic"
+}
