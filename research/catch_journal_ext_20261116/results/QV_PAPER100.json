@@ -1,0 +1,429 @@
+{
+  "CalIt2": {
+    "tables": {
+      "original": {
+        "auroc": {
+          "mean": 0.7704047056050326,
+          "std": 0.006258167941421808,
+          "values": [
+            0.7749939227862367,
+            0.7632759497027689,
+            0.7729442443260922
+          ]
+        },
+        "ap": {
+          "mean": 0.11266641791634811,
+          "std": 0.009599633569374311,
+          "values": [
+            0.11429546141823269,
+            0.10235649582534728,
+            0.12134729650546437
+          ]
+        },
+        "f1": {
+          "mean": 0.10717918829571134,
+          "std": 0.013580717595032288,
+          "values": [
+            0.0915032679738562,
+            0.11538461538461538,
+            0.11464968152866244
+          ]
+        },
+        "aff_f1": {
+          "mean": 0.7357077698210818,
+          "std": 0.03448085322647142,
+          "values": [
+            0.7034909241551734,
+            0.7720766314629499,
+            0.7315557538451221
+          ]
+        },
+        "seconds_median": {
+          "mean": 1.2998026117372017,
+          "std": 0.027070544517468174,
+          "values": [
+            1.3258255552500486,
+            1.2717938339337707,
+            1.3017884460277855
+          ]
+        },
+        "peak_allocated_mib": {
+          "mean": 3333.244140625,
+          "std": 0.0,
+          "values": [
+            3333.244140625,
+            3333.244140625,
+            3333.244140625
+          ]
+        },
+        "parameters": {
+          "mean": 837423724.0,
+          "std": 0.0,
+          "values": [
+            837423724,
+            837423724,
+            837423724
+          ]
+        }
+      },
+      "linear": {
+        "auroc": {
+          "mean": 0.7689222337627898,
+          "std": 0.006546341080441414,
+          "values": [
+            0.7721763054960111,
+            0.7613864886963824,
+            0.7732039070959758
+          ]
+        },
+        "ap": {
+          "mean": 0.11027915569313607,
+          "std": 0.007625241516541007,
+          "values": [
+            0.11329016182207265,
+            0.1016081317296535,
+            0.11593917352768204
+          ]
+        },
+        "f1": {
+          "mean": 0.1039597062526999,
+          "std": 0.010658316426197478,
+          "values": [
+            0.09333333333333334,
+            0.1038961038961039,
+            0.11464968152866244
+          ]
+        },
+        "aff_f1": {
+          "mean": 0.7306078118191323,
+          "std": 0.04141116017549669,
+          "values": [
+            0.6858265735089479,
+            0.767519612353007,
+            0.7384772495954418
+          ]
+        },
+        "seconds_median": {
+          "mean": 0.5105678218727311,
+          "std": 0.0057568437636878736,
+          "values": [
+            0.5053415088914335,
+            0.5096235228702426,
+            0.5167384338565171
+          ]
+        },
+        "peak_allocated_mib": {
+          "mean": 132.9306640625,
+          "std": 0.0,
+          "values": [
+            132.9306640625,
+            132.9306640625,
+            132.9306640625
+          ]
+        },
+        "parameters": {
+          "mean": 54220.0,
+          "std": 0.0,
+          "values": [
+            54220,
+            54220,
+            54220
+          ]
+        }
+      },
+      "qvpaper100": {
+        "auroc": {
+          "mean": 0.7706330615161359,
+          "std": 0.007009547938672675,
+          "values": [
+            0.7740657665023977,
+            0.7625687830103202,
+            0.7752646350356898
+          ]
+        },
+        "ap": {
+          "mean": 0.11239651181198816,
+          "std": 0.009764582853011688,
+          "values": [
+            0.11368553514312835,
+            0.10205143869709142,
+            0.12145256159574469
+          ]
+        },
+        "f1": {
+          "mean": 0.09684514276645169,
+          "std": 0.014604751030376869,
+          "values": [
+            0.08,
+            0.10457516339869281,
+            0.10596026490066225
+          ]
+        },
+        "aff_f1": {
+          "mean": 0.721610596272976,
+          "std": 0.05383954386566652,
+          "values": [
+            0.6630182048234377,
+            0.7689038815355309,
+            0.7329097024599596
+          ]
+        },
+        "seconds_median": {
+          "mean": 0.3596182216663995,
+          "std": 0.017257191885434595,
+          "values": [
+            0.348980510999354,
+            0.35034461299983377,
+            0.3795295410000108
+          ]
+        },
+        "peak_allocated_mib": {
+          "mean": 133.2763671875,
+          "std": 0.0,
+          "values": [
+            133.2763671875,
+            133.2763671875,
+            133.2763671875
+          ]
+        },
+        "parameters": {
+          "mean": 147840.0,
+          "std": 0.0,
+          "values": [
+            147840,
+            147840,
+            147840
+          ]
+        }
+      },
+      "qv": {
+        "auroc": {
+          "mean": 0.7706606852150597,
+          "std": 0.006474187321995591,
+          "values": [
+            0.7745685178228106,
+            0.763187553866213,
+            0.7742259839561556
+          ]
+        },
+        "ap": {
+          "mean": 0.11231295278237315,
+          "std": 0.009658951987369416,
+          "values": [
+            0.11281408882262087,
+            0.1024131878787682,
+            0.12171158164573039
+          ]
+        },
+        "f1": {
+          "mean": 0.10432051608522197,
+          "std": 0.012691840552296524,
+          "values": [
+            0.0915032679738562,
+            0.10457516339869281,
+            0.11688311688311688
+          ]
+        },
+        "aff_f1": {
+          "mean": 0.731960096822768,
+          "std": 0.046746177853472216,
+          "values": [
+            0.6788356212069672,
+            0.7668016891838987,
+            0.7502429800774381
+          ]
+        },
+        "seconds_median": {
+          "mean": 0.3988571857723097,
+          "std": 0.029184342304981292,
+          "values": [
+            0.40305983694270253,
+            0.3677993561141193,
+            0.4257123642601073
+          ]
+        },
+        "peak_allocated_mib": {
+          "mean": 132.85595703125,
+          "std": 0.0,
+          "values": [
+            132.85595703125,
+            132.85595703125,
+            132.85595703125
+          ]
+        },
+        "parameters": {
+          "mean": 37056.0,
+          "std": 0.0,
+          "values": [
+            37056,
+            37056,
+            37056
+          ]
+        }
+      },
+      "qvpaper": {
+        "auroc": {
+          "mean": 0.770728823672405,
+          "std": 0.006428734493935037,
+          "values": [
+            0.7732315307948997,
+            0.7634251176769574,
+            0.7755298225453582
+          ]
+        },
+        "ap": {
+          "mean": 0.1114101129320078,
+          "std": 0.009269196409782576,
+          "values": [
+            0.11262733273670925,
+            0.10159244314042798,
+            0.12001056291888616
+          ]
+        },
+        "f1": {
+          "mean": 0.09709288474389145,
+          "std": 0.014905162154260021,
+          "values": [
+            0.08,
+            0.1038961038961039,
+            0.10738255033557047
+          ]
+        },
+        "aff_f1": {
+          "mean": 0.7243166361987027,
+          "std": 0.051633817996325986,
+          "values": [
+            0.6680540853330585,
+            0.7695343152450949,
+            0.7353615080179546
+          ]
+        },
+        "seconds_median": {
+          "mean": 0.3659153349998026,
+          "std": 0.00841793734455865,
+          "values": [
+            0.3709065439998085,
+            0.3561963279998963,
+            0.3706431329997031
+          ]
+        },
+        "peak_allocated_mib": {
+          "mean": 133.2763671875,
+          "std": 0.0,
+          "values": [
+            133.2763671875,
+            133.2763671875,
+            133.2763671875
+          ]
+        },
+        "parameters": {
+          "mean": 147840.0,
+          "std": 0.0,
+          "values": [
+            147840,
+            147840,
+            147840
+          ]
+        }
+      }
+    },
+    "setup_seconds": {
+      "original": 21.609585323526215,
+      "linear": 22.988454753222566,
+      "qvpaper100": 22.956477193192768
+    },
+    "verdicts": {
+      "qvpaper100": {
+        "time_ratio_to_linear": 0.70434956191979,
+        "memory_ratio_to_linear": 1.0026006273829902,
+        "cost_behind": true,
+        "quality_minus_linear": {
+          "auroc": 0.001710827753346078,
+          "ap": 0.0021173561188520956,
+          "f1": -0.007114563486248213,
+          "aff_f1": -0.00899721554615629
+        },
+        "quality_behind": false,
+        "quality_minus_original": {
+          "auroc": 0.0002283559111032618,
+          "ap": -0.00026990610435995155,
+          "f1": -0.01033404552925965,
+          "aff_f1": -0.014097173548105801
+        },
+        "distinction_vanishes": true,
+        "stop": true,
+        "reproduces_original": true,
+        "cost_over_1_1x_linear": false
+      }
+    },
+    "fit": {
+      "epochs_run": [
+        100,
+        100,
+        100
+      ],
+      "best_epoch": [
+        100,
+        100,
+        100
+      ],
+      "best_valid_mse": [
+        0.0015783438048510387,
+        0.001413010291497347,
+        0.0014334614159630947
+      ],
+      "fit_seconds": [
+        1.3187609449996671,
+        1.4036308630002168,
+        1.3182838009997795
+      ],
+      "pairs": [
+        1825,
+        1825,
+        1825
+      ],
+      "config": {
+        "batch": 512,
+        "init": "torch.nn.Linear default",
+        "lr": 0.001,
+        "max_epochs": 100,
+        "max_epochs_note": "Sensitivity run (PROTOCOL.md 'QV-\uc6d0\ubb38 \uc5d0\ud3ec\ud06c \uc0c1\ud55c \ubbfc\uac10\ub3c4'): cap 100 = epochs in the other QuoVadisTAD NN configs (MLPmixer, Transformer, gcn_lstm yaml); 'source.max_epochs' describes the main 200 run.",
+        "optimizer": "Adam",
+        "patience": 10,
+        "restore_best_weights": true,
+        "source": {
+          "commit": "8e2de5a1574d1f8b2b669e2aa81a34fd92bd5b58",
+          "max_epochs": "quovadis_tad/model_configs/mlp_small_embedd_32_seq_5.yaml (model: 1_Layer_MLP, the 1-layer NN baseline; optimizer adam, learning_rate 0.001, batch_size 512): epochs 200",
+          "not_adopted": "ReduceLROnPlateau(factor 0.9, patience 15) in model_def.py L354-356 is never reached before early stopping (patience 10) and is not in the protocol; config weight_decay 1e-4 is not passed to the optimizer in model_def.py L257-259 (legacy Adam with learning_rate only).",
+          "patience": "quovadis_tad/model_utils/model_def.py L358-360: keras.callbacks.EarlyStopping(monitor='val_loss', patience=10, restore_best_weights=True)",
+          "repository": "https://github.com/ssarfraz/QuoVadisTAD"
+        },
+        "split": "chronological, last 10% valid",
+        "teacher_batch": 128,
+        "teacher_inference_seed": 1000,
+        "training_seed": 0,
+        "valid_fraction": 0.1
+      }
+    }
+  },
+  "interpretation": {
+    "datasets": [
+      "CalIt2"
+    ],
+    "both_distinction_vanishes": true,
+    "any_reproduction_failure": false,
+    "reproduces_but_cost_over_1_1x_linear": {
+      "CalIt2": false
+    }
+  },
+  "same_verdict_as_qvpaper200": {
+    "CalIt2": {
+      "cost_behind": true,
+      "quality_behind": true,
+      "distinction_vanishes": true,
+      "stop": true,
+      "reproduces_original": true,
+      "cost_over_1_1x_linear": true
+    }
+  }
+}

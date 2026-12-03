@@ -8,6 +8,8 @@
 !requirements*.txt
 !*.ini
 !.gitignore
+# Final CATCH journal-extension results are published as source data for SUMMARY.md.
+!research/catch_journal_ext_20261116/results/*.json
 .*
 !.gitignore
 .venv*/
