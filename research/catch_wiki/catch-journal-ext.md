@@ -162,3 +162,59 @@
 - F(채널 가중 공유 릿지, 파라미터 +0): MSL AUROC −0.013으로 악화 → 기각.
 - A1(연속 채널 전용 릿지): MSL AUROC +0.022(격차 .040→.018). 그러나 규칙을 MSL을 보고 정했고, 독립 확인 자료 SMD에서 이득 없음(ΔAUROC +.0004). 연속 채널이 많은 자료(GECCO 9/9, PSM 25/25, SMD 37/38)에서는 채널별 독립 릿지가 되어 크기만 3–38배 증가.
 - 판단: A1은 제안 기법에 넣지 않는다. "채널 성질이 섞이면 공유 선형이 약하고, 채널을 나누면 일부 회복된다"는 실패 조건 분석으로만 쓴다. 적용 규칙을 쓰려면 사전 등록 후 성질이 섞인 다른 자료로 재확인이 필요하다(미실행).
+
+## slr-r2-check (2026-11-23)
+
+근거(2026-11-23 확인): PROTOCOL `slr-r2-check` 절(계산 전 기록), `analysis/slr_check/CHECK_<자료>_s<시드>.json`·`SLR_CHECK_SUMMARY.json`, `results/SLR_EXEC.json`(격차), `~/.dori/reports/2026-11-23-slr-r2-check.md`. 저장 CATCH·SLR-I만 사용, 새 학습 없음.
+
+- 질문: 레이블 없이 정상 검증 창만으로 SLR-I가 CATCH 품질을 잃을 자료를 가릴 수 있는가.
+- 규칙: 위험 = D3 < .95 또는 D2 < .80(세 시드 평균). D1 = 공유 R², D2 = 채널별 R² 최솟값, D3 = 검증 창 5,000개의 CATCH·SLR-I 창 점수 Spearman. 손상 = SLR-I − CATCH 평균 ΔAUROC·ΔAP < −.01 또는 ΔAff-F1 < −.02.
+- 결과: 사후 일관 5/5. 위험·손상 모두 MSL만(ΔAUROC −.040). 시드 단위 14/15 일치(CalIt2 s0 ΔAff-F1 −.025는 원본 시드 표준편차 .034 안).
+- 분리력은 D3만 있다: MSL .898–.905 대 나머지 ≥ .9966. D2는 MSL .894–.901 대 SMD .906(간격 .005), D1은 MSL .986 대 CalIt2 .989(간격 .002)로 분리력이 없다. D1 < .95 대조 규칙은 MSL을 놓친다(4/5).
+- 교사의 항등 복원 R²(y≈x)는 성립 조건이 아니다: MSL .96인데 손상, CalIt2·GECCO·SMD는 음수인데 안전.
+- 해석(유도): 점수는 역정규화 공간 오차라 연속 채널(MSL 채널 0, 세 시드 모두 D2 최저)의 근사 오차가 순위에 드러나고, 정규화 공간 R²는 이진·상수 54채널에 묻힌다.
+- 한계: (1) 사후 확인이다. 규칙 전 MSL s0 D3(.904)를 봤다. (2) 손상 사례가 1건(MSL)이라 민감도·특이도를 말할 수 없다. (3) D3는 SLR-I를 적합한 뒤 계산하므로 "압축 전"이 아니라 "배포 전" 진단이다. (4) 정상 창의 순위만 보므로 이상 창에서만 생기는 차이는 못 잡는다.
+- 기여로 주장하려면 새 자료·새 원본 설정에서 D3 임계값을 사전 등록한 전향 검증이 필요하다(설계안은 보고서, 미실행).
+
+## slr-teacherfree (2026-11-23)
+
+근거(2026-11-23 확인): PROTOCOL `slr-teacherfree` 절(계산 전 기록)과 그 아래 "mean0 보호값 정정 v3", `results/SLR_TEACHERFREE.json`(판정), `runs/<자료>/seed0/slr_exec/MEASURE_{tfmr,tfar,f1mean0v3,f1pcaerrv2}_harness.json`·`OLS_AR.json`, `results/SLR_EXEC.json`(CATCH·SLR-I 시드 0–2), `analysis/slr_teacherfree/NAN_PROBE.log`, `~/.dori/reports/2026-11-23-slr-teacherfree.md`.
+
+- 질문: 교사 출력을 목표로 쓰는 것(증류)이 의미 있는가. 리뷰어 질문 "교사 없이 선형을 맞추면 되지 않나"(배경 arXiv 2602.00672, 프리프린트)에 대한 답.
+- 설계: 같은 크기(192×192+192, 채널 공유)·같은 입력(RevIN 정규화 창)·같은 점수 경로(CATCH 시간+주파수 오차)·같은 λ 규칙에서 목표만 바꿨다. SLR-I = 교사 출력, TF-MR = 대각 0 마스크 복원(EASE 닫힌 해), TF-AR = 창 안 엄격 하삼각 자기회귀. 참고선 mean0·PCA-Error, 기술 항목 OLS-AR(원문형, 판정 미사용). 교사 없는 arm은 scaler가 시드 0–2에서 같아 시드 0 1회.
+- 판정 규칙: 허용 폭 tol = max(게이트 폭, SLR-I 시드 표준편차), 지표 AUROC·AP·Aff-F1. 주 비교 대상은 지표별로 {TF-MR, TF-AR} 중 최댓값, 보조는 mean0·PCA-Error까지 포함한 최댓값.
+- **판정(사전 규칙 그대로): 주 비교 "자료 의존"** — GECCO·MSL SLR-I가 낫다(GECCO AP +.245, MSL AUROC +.020), SMD 교사 없는 쪽이 낫다(AUROC −.016, AP −.044), PSM 같다, CalIt2 혼재(AUROC −.037, AP +.019). 보조 비교는 "교사 없는 선형이 같거나 낫다(못하다 3/5)".
+- 비교 대상의 편향(해석): 주 비교 대상은 지표별 최댓값을 서로 다른 arm에서 조합한 것이라 교사 없는 쪽에 유리하다. 단일 arm으로 보면 SMD의 TF-MR은 AUROC .816·AP .219로 SLR-I(.800·.175)보다 높지만 Aff-F1은 .758로 SLR-I .846보다 떨어지고, TF-AR은 .797·.175·.856으로 SLR-I와 세 지표 모두 허용 폭 안(비슷)이다.
+- 교사 없는 arm은 한 지표에서 이기고 다른 지표에서 무너지는 경우가 많다: PSM PCA-Error AUROC .794·AP .536인데 Aff-F1 .418, CalIt2 PCA-Error Aff-F1 .123, GECCO TF-MR·TF-AR AP .160·.148(CATCH .404). 반면 SLR-I − CATCH는 MSL을 뺀 네 자료에서 AUROC·AP·F1·Aff-F1 모두 게이트 허용 폭 안이다(최대 |Δ| .0044, PSM Aff-F1). MSL은 AUROC −.040·AP −.017.
+- CATCH 대비 단일 교사 없는 arm(검산): 네 지표 모두 CATCH 이상인 arm은 **없다**(GECCO mean0도 AUROC −.0015·Aff-F1 −.0014). 네 지표 모두 게이트 허용 폭 안인 arm은 GECCO mean0(AP +.062), PSM TF-MR, SMD TF-AR 셋이다. 즉 교사 없는 arm이 CATCH 품질을 내는 자료는 있지만 자료마다 다른 arm이라 어느 arm이 될지 미리 알 수 없다(유도).
+- 원문형 OLS-AR은 다섯 자료 모두 AUROC가 CATCH보다 낮다(SMD .729 대 .801, GECCO .732 대 .965). 평가 조건(공식 백분위 임계값, AUROC·AP·Aff-F1, 이어 붙인 한 시계열)이 원문(점수 조정 Best-F1 계열, 기계별 평가)과 달라 원문 반박이 아니라 "CATCH 평가 조건에서는 강한 기준선이 아니다"로 한정한다.
+- 비용: 교사 없는 arm과 SLR-I는 시간·GPU 메모리·파라미터·MACs가 같다. 차이는 준비 비용뿐(교사 없는 arm 적합 0.02–7.5초, SLR-I는 CATCH 학습 + 적합).
+- mean0 보호값 v3 경위: SMD mean0(v2, 원 척도 +1e-4)이 임계값 NaN으로 실패했다. 재현 결과 학습 구간 창 137718 채널 29의 평탄 구간(std .0026)에서 창 평균+1e-4가 입력과 float32에서 같아져 192점 중 178점 오차가 0, 한 시점을 덮는 32개 패치가 모두 오차 0이 되어 공식 `frequency_criterion`의 `main_loss.sum(1)/non_zero_cnt`가 0/0이었다. 값 크기 문제가 아니다(SMD 최대 |z| 657 < 1e-4 소멸 경계 839). 고정 상수 보호값은 우연히 상쇄될 수 있어, mean0에만 시점별 부호 교대 보호값 1e-4×(−1)^t를 적용해 다섯 자료를 다시 쟀다. 네 자료에서 v3 − v2 차이는 최대 7e-5. 네 자료의 v2 값은 정정 전에 봤고, SMD mean0은 값을 보기 전에 정정했다. 다른 arm은 실패 없음.
+- 결론(해석): 같은 크기·비용에서 교사 목표의 품질 이득은 자료에 따라 생기거나 사라진다. 증류의 남는 가치는 "조건부 품질 이득"보다 "CATCH 품질을 자료와 무관하게 재현한다"(MSL 예외)는 예측 가능성 쪽이다.
+- 한계: 자료 5개, 교사 없는 arm 시드 1회(결정적), 비교 대상 최댓값 선택의 편향, CalIt2·GECCO mean0·PCA-Error 값은 규칙 전에 봄, TF-AR 창 위치 0은 편향만 사용.
+
+
+## slr-measure (2026-11-24)
+
+근거(2026-11-24 확인): PROTOCOL `slr-measure` 절과 보충 "5 보충"·"1 보충"·"1 축소와 보조 측정 6·7"(모두 계산 전 기록), `analysis/slr_measure/`(`TIME_*`·`FIT_SPLIT_*`·`D3_QVLD_*`·`MACS_*`·`INT8_*`·`LAT1_*`·`OPCOUNT_*.json`, 스크립트), 기존 `runs/<자료>/seed*/slr_exec/MEASURE_*_harness.json`·`FIT_qv.json`·`FIT_qvpaper.json`, `~/.dori/reports/2026-11-24-slr-measure.md`. 저장 모델만 사용, 새 원본 학습 없음.
+
+결론 7가지:
+1. **SLR-I 시간은 GPU로 보고하고 CPU는 참고 행.** 사전 규칙(CPU 8스레드/GPU ≤ 2, 전 자료)이 성립하지 않는다: 실측 CalIt2 4.4, GECCO 13.5, PSM 19.8배. MSL·SMD 8스레드와 GECCO 이후 1스레드는 판정 확정 뒤 재지 않고 창·채널당 시간으로 늘린 예상값(측정 아님)이다. GPU 호출 시간의 96.7–99.0%는 모델 밖 공통 처리(데이터 로더·점수 계산·임계값)다(SMD 호출 274 s 중 모델 2.8 s).
+2. **SLR-I 적합은 교사 forward가 89–99%, 닫힌 해 풀기는 약 0.1 s**(5자료 × 3회, 다시 푼 가중치는 저장 `qv.pt`와 차이 0). SMD에서 SLR-I 74 s가 QV-LD 888 s보다 짧은 이유는 교사에 넣는 창 수(20,000창 × 마스크 3 = 60,000 대 적합 구간 모든 step-1 창 566,533)와 QV-LD의 SGD 189 s다. 창당 교사 시간은 같다(1.217 대 1.234 ms). MSL에서는 반대로 SLR-I 교사가 더 길다(357 대 270 s) → "적합이 빠르다"는 일반 성질이 아니라 창 수 상한 규칙의 결과다.
+3. **QV-LD D3(slr-r2-check와 같은 정의)는 사전 규칙(평균 D3 < .95 ⇔ 방향 무관 이탈)과 4/5 일치.** PSM 향상(ΔAUROC +.051, D3 .811)과 MSL 붕괴(ΔAff-F1 −.248, D3 .849)가 둘 다 낮은 D3로 나타난다 → **D3는 교사 이탈을 보지만 방향(향상·손상)은 구별하지 못한다.** **SMD는 불일치**: ΔAff-F1 −.0244로 이탈 기준(.02)을 근소하게 넘었지만 D3 .976. PSM은 출력 R² .996인데 D3 .811(출력 근사 정도와 점수 순위 보존은 다른 양). SLR-I D3 재계산이 저장값과 최대 4.5e-7 차이로 파이프라인 일치. 한계: PSM 향상·MSL 붕괴는 이미 알던 결과라 사후 일관성이다.
+4. **기존 `macs_per_window`는 모델 forward만, 어텐션 einsum 포함·FFT 제외.** torch 2.14.1 `FlopCounterMode`는 `fft`·`ifft`를 0으로 센다. 모델 FFT를 더해도 +0.4% 이하. 점수 계산의 FFT(128,800·C MAC/창)는 SLR-I 모델(36,864·C)의 3.49배라 SLR-I의 기존 MACs는 창당 연산의 22%만 보여 준다. 세는 규칙: MAC = 곱-덧셈 1회, FFT 1회 = 2.5·N·log2 N, 원소별 연산 제외. 호출당 창 수 = 적합 step-1 + 시험 step-1 + 시험 비중첩(`thre` 로더, `SegLoader.__len__`).
+5. **CATCH INT8 참고선: 5자료 × 3시드 모두 품질 유지**(사전 기준 |ΔAUROC|·|ΔAP| ≤ .01, |ΔAff-F1| ≤ .02; 최대 MSL ΔAUROC −.0043), INT8 CATCH D3 .990–.99999, 바이트 0.250–0.253배, BOPs 0.063–0.158배. **시간은 "INT8 미지원"**(가짜 양자화는 FP32 커널로 실행).
+6. **배치 1 지연(보조):** GPU에서 SLR-I 창당 합계 1.06–1.09 ms 중 모델 0.25 ms, 나머지 약 0.8 ms는 모든 arm에 같은 공통 처리. CATCH/SLR-I 합계 시간 비 3.5–12.1배 대 MACs 비 36–5,136배. 합계 시간 순위는 MACs 순위와 1/5, 메모리 바이트 순위와 0/5 자료에서 같다. 작은 모델의 GPU 모델 시간은 커널 고정비가 정한다(CalIt2 QV-LD 0.10 ms < SLR-I 0.25 ms, MAC은 QV-LD가 2배).
+7. **MACs 대표성(형 질문):** `TorchDispatchMode`로 실행된 aten 연산 전수(배치 1, `no_grad`) 기준, 사전 규칙(MAC 비율 ≥ 0.9 & MAC 연산이 메모리 바이트 ≥ 50%)으로 모델만 보면 CATCH 4/5(PSM 부족), QV-LD 5/5 "대표 가능", CATCH+SLR 0/5, SLR-I 2/5. 탐지 1창(모델+점수) 기준 SLR-I는 MAC 비율 .146–.147, 메모리 MAC 몫 0–6%로 5/5 "부족". 점수 경로는 MAC 0, 원소별 약 84,000·C(대부분 `zeros`·`scatter_`·`repeat`), 메모리 약 1.1 MB·C. 첫 계측은 `inference_mode`에서 `linear`·`fft`가 분해되지 않아 MAC 0으로 잡혀 폐기했다.
+
+비용 보고 원칙(이 측정에서 정한 것):
+- 시간은 **모델 시간 / 공통 처리 시간 / 합계**로 나눠 적는다. 공통 처리(로더·점수·임계값)는 모든 arm에 같고 작은 모델에서는 합계를 지배한다.
+- **큰 모델(CATCH·QV-LD)의 모델 연산은 MACs로 대표 가능**하다. **SLR-I(와 CATCH+SLR)는 MACs만으로 부족**하므로 원소별 연산 수·메모리 바이트·실측 시간(배치 1과 호출 단위)을 함께 적는다. "SLR-I MACs 1/1,000"은 모델만의 값이다.
+- SLR-I 시간은 GPU로 보고하고 CPU는 참고 행으로만 둔다(CPU 행에는 스레드 수·측정/예상 구분을 적는다).
+- INT8 모델은 MACs가 그대로라 바이트와 BOPs(= MAC × b_w × b_a, FP32로 남은 연산은 32×32, 누산기 항 제외)를 함께 적고, 정수 커널이 없으면 시간은 "INT8 미지원"으로 표시한다.
+
+INT8 참고선 방식과 출처(원문 PDF로 절·식·문장 확인):
+- 방식: 표준 정적 사후 양자화 W8A8. 모든 `nn.Linear` 가중치는 출력 채널별 대칭 INT8, 입력은 텐서별 비대칭 UINT8(보정 창 1,000개 전체 min/max, 마스크 난수 17100, 레이블 미사용), 바이어스·FFT·어텐션 einsum·softmax·LayerNorm·RevIN·점수 계산은 FP32. torch 2.14.1 `fake_quantize_per_channel_affine`·`fake_quantize_per_tensor_affine`로 실행. 식은 `PerChannelMinMaxObserver(qint8, per_channel_symmetric)`(= `default_per_channel_weight_observer`)와 기본 인자 `MinMaxObserver()`(quint8, per_tensor_affine, 0–255)와 scale·영점·출력 차이 0으로 같다. PyTorch 이름 붙은 기본 qconfig와는 다르다(`default_per_channel_qconfig`는 활성값 0–127, fbgemm/x86 기본은 `HistogramObserver`).
+- 주 근거: Krishnamoorthi, arXiv 1806.08342v1(2018) 초록 1항(가중치 채널별 + 활성값 층별 8비트 사후), 2.1절 식 (1)–(3), 2.2절 식 (7)–(9), 2.5절(min/max; 원문은 활성값에 이동 평균 min/max를 써서 우리 방식과 다름), 2.6절, 8절 "Use symmetric-per-channel quantization of weights with post training quantization as a starting point."
+- 보조: Nagel et al., arXiv 2106.08295v1(2021) 2.4.1절(비대칭 활성값 + 대칭 가중치가 흔한 방식), 3.1절 식 (14)–(15)(min-max), 3.5절 표준 PTQ 파이프라인의 양자화기 권고. CLE·AdaRound·편향 보정·MSE 범위는 쓰지 않았으므로 "Nagel 파이프라인 적용"이라 쓰지 않는다.
+- 한정: Jacob et al., CVPR 2018(arXiv 1712.05877v1)은 2.1절 식 (1) `r = S(q − Z)`의 정의로만 인용한다(가중치도 배열당 한 쌍이고 양자화 인지 학습이라 권고 근거 아님).

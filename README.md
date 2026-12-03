@@ -6,6 +6,7 @@
 
 ## 먼저 읽을 자료
 
+- [CATCH 경량화 연구 정리(SLR): 문제·방법·결과·판단·한계](research/catch_journal_ext_20261116/SUMMARY.md)
 - [논문 원고·그림 안내](research/catch_paper_draft_20261026/README.md)
 - [전체 연구 보고서](research/catch_paper_draft_20261026/FULL_RESEARCH_REPORT.md)
 - [경량 복원기 실험](research/catch_lightweight_decoder_20261023/)
@@ -24,6 +25,7 @@
 | [catch_lightweight_decoder_20261023](research/catch_lightweight_decoder_20261023/) | 경량 복원기 적합·평가 |
 | [catch_decoder_target_audit_20261024](research/catch_decoder_target_audit_20261024/) | 목표 선택 대조와 전체 예측 비용 측정 |
 | [catch_paper_draft_20261026](research/catch_paper_draft_20261026/) | 원고, 연구 보고서, 인용 근거와 그림 |
+| [catch_journal_ext_20261116](research/catch_journal_ext_20261116/) | 저널 확장 검토: 재학습 다중 시드·다섯 자료 재현, SLR-I·QV-LD 비교, 비용 측정 |
 
 [generated-images/](generated-images/)의 그림과 CATCH 실행환경은 기존 위치를
 유지했어요. 개별 실험의 실행 방법과 검증 결과는 해당 폴더의 문서를 참고하세요.

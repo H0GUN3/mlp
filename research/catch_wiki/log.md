@@ -90,3 +90,29 @@
 ## [2026-11-22] ingest | F·A1 판정과 A1 실패 조건 분석
 
 - `results/SLR_EXEC.json`과 slr-exec 보고서를 읽고 [CATCH 저널 확장](catch-journal-ext.md)에 F 기각, A1을 실패 조건 분석으로 둔다는 판단을 추가했다. 원자료는 수정하지 않았다.
+
+## [2026-11-23] ingest | slr-r2-check 레이블 없는 SLR-I 적용 진단
+
+- `analysis/slr_check/` 결과와 `~/.dori/reports/2026-11-23-slr-r2-check.md`를 읽고 [CATCH 저널 확장](catch-journal-ext.md)에 사후 일관 5/5, 분리력은 D3만, 항등 R²는 조건 아님, 한계(사후·손상 1건·배포 전 진단·이상 창 차이 미검출)를 추가했다. 원자료는 수정하지 않았다.
+
+## [2026-11-23] ingest | slr-teacherfree 교사 출력 목표 대 교사 없는 같은 크기 선형
+
+- `results/SLR_TEACHERFREE.json`, 측정 JSON, `analysis/slr_teacherfree/NAN_PROBE.log`, PROTOCOL `slr-teacherfree` 절, `~/.dori/reports/2026-11-23-slr-teacherfree.md`를 읽고 [CATCH 저널 확장](catch-journal-ext.md)에 `slr-teacherfree (2026-11-23)` 절을 추가했다: 주 비교 판정 '자료 의존', 최댓값 조합 비교의 편향과 SMD 단일 arm 비교, 교사 없는 arm의 지표 붕괴 사례, SLR-I의 CATCH 재현(MSL 제외), CATCH 대비 단일 arm 검산(전 지표 이상인 arm 없음, 허용 폭 안 3개), 원문형 OLS-AR, mean0 보호값 v3 경위. 원자료는 수정하지 않았다.
+
+
+## [2026-11-24] ingest | 실험 자료의 이상 비율·형태와 해석 주의점
+
+- `research/catch_journal_ext_20261116/data/`(TAB 묶음, `DETECT_META.csv`), lane slr-bench-check 집계 `~/.dori/scratch/slr-bench-check/tab_stats.json`과 보고서를 읽고 [실험 자료의 이상 비율·형태](datasets.md)를 만들었다: 5개 자료의 학습/시험 이상 비율·구간, TAB 긴 형식, 지표별 해석 주의점(PSM은 AUROC 중심 등), CATCH 설정 차이. CalIt2 이상 수는 원자료로 다시 세어 일치를 확인했다. `DATASETS.md`의 "시험 이상 비율" 오기는 기록만 하고 수정하지 않았다. 원자료는 수정하지 않았다.
+
+## [2026-11-24] update | DATASETS.md 이상 비율 열 정정 반영
+
+- 형 승인으로 `catch_journal_ext_20261116/DATASETS.md`의 "시험 이상 비율(META)" 열 이름을 "전체 이상 비율(META)"로 고치고 시험 구간 비율 열과 정정 메모를 더했다. [실험 자료의 이상 비율·형태](datasets.md)의 미수정 표시를 갱신했다.
+
+
+## [2026-11-25] update | slr-measure 결과 반영
+
+- lead 요청으로 [CATCH 저널 확장](catch-journal-ext.md)에 "slr-measure (2026-11-24)" 절을 더했다: 측정 7가지 결론(SLR-I CPU·GPU 시간, 적합 시간 분리, QV-LD D3, MACs 범위, CATCH INT8 참고선, 배치 1 지연, MACs 대표성), 비용 보고 원칙, INT8 방식·출처. 근거는 `catch_journal_ext_20261116/PROTOCOL.md` slr-measure 절과 `analysis/slr_measure/` 결과, `~/.dori/reports/2026-11-24-slr-measure.md`. `datasets.md`는 다른 lane 작업 중이라 건드리지 않았다. 원자료는 수정하지 않았다.
+
+## [2026-11-25] update | 무작위 기준선·VUS-PR 해석 주의 반영
+
+- lead 요청으로 [실험 자료의 이상 비율·형태](datasets.md) 해석 주의점에 "무작위 기준선 (slr-refmetrics)" 절을 더했다: 자료별 무작위 AUROC·AP·F1·Aff-F1·VUS-PR(창 길이 포함) 표, Aff-F1 무작위 바닥 .60–.68, CalIt2 무작위 VUS-PR .257 부풀림으로 자료 간 비교 금지, acf numpy 대체의 원문 소스 대조(차이 ≤ 1.6e-15, 창 길이 동일, 설치 패키지와 직접 대조는 못 함). 근거는 `catch_journal_ext_20261116/PROTOCOL.md` slr-refmetrics 절, `analysis/slr_refmetrics/`(REFMETRICS_SUMMARY.json, ACF_CHECK.json), `~/.dori/reports/2026-11-24-slr-refmetrics.md`. 원자료는 수정하지 않았다.
