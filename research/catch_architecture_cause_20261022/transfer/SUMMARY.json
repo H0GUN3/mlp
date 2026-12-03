@@ -1,0 +1,179 @@
+{
+  "checkpoint_sha256": "c59ef74b8ba45339c426f9eff0ad8cd89e19149aa272f7b54984321e3618cb86",
+  "code_sha256": {
+    "architecture.py": "b5fb294db0883ba41340846d5e6f177e6194e53bc108d555451f53926c234b61",
+    "transfer.py": "664967fcb55021958748519e1728872ba9b1756b76599cfe010b843f05bb6b1e",
+    "trial.py": "47adf144d1094f963e06ff72c92d43a389c6ec35a7863e51e2194d20dc584c26"
+  },
+  "independent_scatter_pass": true,
+  "native_seed0_replay_exact": true,
+  "native_unscored_tail": 63,
+  "new_training_runs": 0,
+  "protocol_sha256": "4031427b05805b74c8b2c8543fdb5a2a9f18f0a505aa871d6f1fc718d758c20b",
+  "results": [
+    {
+      "independent_scatter_pass": true,
+      "seed": 0,
+      "variants": {
+        "consensus": {
+          "cost": {
+            "aggregation_seconds": 0.05525181500706822,
+            "forward_windows": 28288,
+            "peak_allocated_bytes": 2187320832,
+            "seconds": 53.392448771046475
+          },
+          "joint_gain": true,
+          "metric_delta": {
+            "auprc": 0.08931623598919691,
+            "auroc": 0.018418165056133584
+          },
+          "metrics": {
+            "auprc": 0.7082007474891858,
+            "auroc": 0.975634903771218
+          },
+          "threshold": null
+        },
+        "original": {
+          "cost": {
+            "aggregation_seconds": 0,
+            "forward_windows": 148,
+            "peak_allocated_bytes": 2187984384,
+            "seconds": 0.6671178829856217
+          },
+          "joint_gain": false,
+          "metric_delta": {
+            "auprc": 0.0,
+            "auroc": 0.0
+          },
+          "metrics": {
+            "auprc": 0.6188845114999889,
+            "auroc": 0.9572167387150844
+          },
+          "threshold": null
+        },
+        "reuse_only": {
+          "joint_gain": false,
+          "metric_delta": {
+            "auprc": -0.0006919706539948445,
+            "auroc": -0.00021992907200840683
+          },
+          "metrics": {
+            "auprc": 0.6181925408459941,
+            "auroc": 0.956996809643076
+          },
+          "threshold": null
+        }
+      }
+    },
+    {
+      "independent_scatter_pass": true,
+      "seed": 2022,
+      "variants": {
+        "consensus": {
+          "cost": {
+            "aggregation_seconds": 0.05003088596276939,
+            "forward_windows": 28288,
+            "peak_allocated_bytes": 2187320832,
+            "seconds": 53.77779146598186
+          },
+          "joint_gain": true,
+          "metric_delta": {
+            "auprc": 0.08971923797597858,
+            "auroc": 0.018461790094498554
+          },
+          "metrics": {
+            "auprc": 0.7082437196916133,
+            "auroc": 0.975639478411364
+          },
+          "threshold": null
+        },
+        "original": {
+          "cost": {
+            "aggregation_seconds": 0,
+            "forward_windows": 148,
+            "peak_allocated_bytes": 2187320832,
+            "seconds": 0.27983979193959385
+          },
+          "joint_gain": false,
+          "metric_delta": {
+            "auprc": 0.0,
+            "auroc": 0.0
+          },
+          "metrics": {
+            "auprc": 0.6185244817156347,
+            "auroc": 0.9571776883168654
+          },
+          "threshold": null
+        },
+        "reuse_only": {
+          "joint_gain": false,
+          "metric_delta": {
+            "auprc": -7.430932356433662e-05,
+            "auroc": -9.388835580625976e-05
+          },
+          "metrics": {
+            "auprc": 0.6184501723920703,
+            "auroc": 0.9570837999610592
+          },
+          "threshold": null
+        }
+      }
+    },
+    {
+      "independent_scatter_pass": true,
+      "seed": 2023,
+      "variants": {
+        "consensus": {
+          "cost": {
+            "aggregation_seconds": 0.04532409901730716,
+            "forward_windows": 28288,
+            "peak_allocated_bytes": 2187320832,
+            "seconds": 54.019986557075754
+          },
+          "joint_gain": true,
+          "metric_delta": {
+            "auprc": 0.08947137139991468,
+            "auroc": 0.018410199121241866
+          },
+          "metrics": {
+            "auprc": 0.7081157109897742,
+            "auroc": 0.9756219591270189
+          },
+          "threshold": null
+        },
+        "original": {
+          "cost": {
+            "aggregation_seconds": 0,
+            "forward_windows": 148,
+            "peak_allocated_bytes": 2187320832,
+            "seconds": 0.27999482303857803
+          },
+          "joint_gain": false,
+          "metric_delta": {
+            "auprc": 0.0,
+            "auroc": 0.0
+          },
+          "metrics": {
+            "auprc": 0.6186443395898595,
+            "auroc": 0.957211760005777
+          },
+          "threshold": null
+        },
+        "reuse_only": {
+          "joint_gain": false,
+          "metric_delta": {
+            "auprc": -0.0002720513249241385,
+            "auroc": -0.00013490137566496418
+          },
+          "metrics": {
+            "auprc": 0.6183722882649354,
+            "auroc": 0.957076858630112
+          },
+          "threshold": null
+        }
+      }
+    }
+  ],
+  "scored_points": 28416,
+  "series": "SMD/machine-1-1"
+}

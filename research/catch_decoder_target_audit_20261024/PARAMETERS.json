@@ -1,0 +1,18 @@
+{
+  "after_heads_only": 785644,
+  "new_linear": 17856,
+  "new_total": 54220,
+  "other_removed": {
+    "expansion": 2560,
+    "get_i": 262656,
+    "get_r": 262656,
+    "ircom": 73920,
+    "unused_final": 73920,
+    "unused_norm": 32,
+    "unused_rfftlayer": 73536
+  },
+  "other_removed_total": 749280,
+  "retained": 36364,
+  "total": 837423724,
+  "two_heads": 836638080
+}

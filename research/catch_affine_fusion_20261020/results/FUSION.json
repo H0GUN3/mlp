@@ -1,0 +1,32 @@
+{
+  "head_f1": {
+    "composition_peak_allocated_bytes": 1318270976,
+    "composition_seconds": 0.05531160905957222,
+    "float32_hidden_allclose": false,
+    "float32_max_hidden_difference": 2.09808349609375e-05,
+    "float32_mean_hidden_difference": 2.438007982163981e-07,
+    "float64_identity_pass": true,
+    "float64_max_difference": 7.993605777301127e-14,
+    "fused_weight_shape": [
+      6144,
+      1536
+    ],
+    "hidden_comparison_is_not_final_score_gate": true
+  },
+  "head_f2": {
+    "composition_peak_allocated_bytes": 1280571392,
+    "composition_seconds": 0.010581525042653084,
+    "float32_hidden_allclose": false,
+    "float32_max_hidden_difference": 9.5367431640625e-06,
+    "float32_mean_hidden_difference": 2.5358005473208323e-07,
+    "float64_identity_pass": true,
+    "float64_max_difference": 4.707345624410664e-14,
+    "fused_weight_shape": [
+      6144,
+      1536
+    ],
+    "hidden_comparison_is_not_final_score_gate": true
+  },
+  "parameters_after": 173085680,
+  "parameters_before": 229708784
+}

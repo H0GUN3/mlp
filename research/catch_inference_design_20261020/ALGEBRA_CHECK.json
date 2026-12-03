@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "Small float64 fixture for patch-major affine composition with the original residual branch retained.",
+  "seed": 20261020,
+  "shape": {
+    "batch": 2,
+    "channels": 3,
+    "patches": 3,
+    "latent_features": 2,
+    "expanded_features": 4,
+    "output_features": 12
+  },
+  "rtol": 1e-12,
+  "atol": 1e-12,
+  "max_absolute_error_real": 1.4210854715202004e-14,
+  "max_absolute_error_imaginary": 7.105427357601002e-15,
+  "real_model_optimization_runs": 0,
+  "limitations": [
+    "This is not validation on the full trained CATCH matrices.",
+    "No inference speedup or memory reduction of the proposed transformation has been measured.",
+    "The transformation must not remove the residual input or cross a nonlinear operation."
+  ]
+}

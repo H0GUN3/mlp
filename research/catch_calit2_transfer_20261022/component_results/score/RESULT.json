@@ -1,0 +1,54 @@
+{
+  "code_sha256": {
+    "components.py": "912ce42b8cf514eb00367595abf92a1e1ccfd16db8310a5da663b80ce05fb2f9",
+    "test_components.py": "a42015550d19e3d19e6e6d719073c374b119a5b248ca9ae9656836a8d2a411ab",
+    "verify_components.py": "151b0bbdf8f115442f11f2a8fb84af7a440d0b640f99fcf816286c9940199d12"
+  },
+  "component_sha256": "b896ca623dccca757ab82413f3c0d6e47a82c648d00e54228a152a6e1ca0606b",
+  "mode": "score",
+  "new_neural_inference_passes": 1,
+  "new_training_runs": 0,
+  "original_replay_pass": true,
+  "protocol_sha256": "f18579f472b87cb883ca8e9071cf71f6ff3fe064eb21cbaefc8ed3d149e0ca4c",
+  "results": {
+    "combined": {
+      "joint_gain_observed": false,
+      "metric_delta": {
+        "auprc": 0.0,
+        "auroc": 0.0
+      },
+      "metrics": {
+        "auprc": 0.1133109252293003,
+        "auroc": 0.8373406112572098
+      },
+      "threshold_from_scores_only": null
+    },
+    "frequency": {
+      "joint_gain_observed": false,
+      "metric_delta": {
+        "auprc": -0.03400747235622717,
+        "auroc": -0.019237143930520895
+      },
+      "metrics": {
+        "auprc": 0.07930345287307312,
+        "auroc": 0.8181034673266889
+      },
+      "threshold_from_scores_only": null
+    },
+    "temporal": {
+      "joint_gain_observed": false,
+      "metric_delta": {
+        "auprc": -0.00677840351592239,
+        "auroc": -0.05733022474641447
+      },
+      "metrics": {
+        "auprc": 0.1065325217133779,
+        "auroc": 0.7800103865107954
+      },
+      "threshold_from_scores_only": null
+    }
+  },
+  "score_lambda": 0.5,
+  "status": "EXPLORATORY_COMPONENT_AUDIT",
+  "test_labels_used_for_threshold": false
+}

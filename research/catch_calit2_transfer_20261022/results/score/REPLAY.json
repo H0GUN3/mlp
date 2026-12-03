@@ -1,0 +1,17 @@
+{
+  "loading_seconds": 0.8077821029582992,
+  "max_score_difference": 0.0,
+  "metric_delta": {
+    "auprc": 0.0,
+    "auroc": 0.0
+  },
+  "metrics": {
+    "auprc": 0.1133109252293003,
+    "auroc": 0.8373406112572098
+  },
+  "numerical_pass": true,
+  "numerical_violations": 0,
+  "prediction_mismatches": null,
+  "quality_pass": true,
+  "status": "REPLAY_PASS"
+}

@@ -1,0 +1,237 @@
+{
+  "checkpoint_sha256": "c59ef74b8ba45339c426f9eff0ad8cd89e19149aa272f7b54984321e3618cb86",
+  "control_reload": {
+    "load_peak_allocated_bytes": 1847121920,
+    "load_seconds": 5.391619170899503,
+    "parameters": 229708784
+  },
+  "new_training_runs": 0,
+  "original_numerical_failure_preserved": true,
+  "records": [
+    {
+      "arm": "reference",
+      "evidence_dir": "results",
+      "incremental_peak_bytes": 1260002304,
+      "max_score_difference": 0.0,
+      "mean_score_difference": 0.0,
+      "metrics": {
+        "auprc": 0.6188845114999889,
+        "auroc": 0.9572167387150844,
+        "confusion_matrix_tn_fp_fn_tp": [
+          22922,
+          2800,
+          246,
+          2448
+        ],
+        "f1": 0.6164694031730044,
+        "precision": 0.46646341463414637,
+        "recall": 0.9086859688195991
+      },
+      "numerical_contract": "PASS",
+      "numerical_failure_message": null,
+      "numerical_violations": 0,
+      "parameters": 229708784,
+      "peak_allocated_bytes": 2187370496,
+      "peak_reserved_bytes": 3365928960,
+      "prediction_mismatches": 0,
+      "quality_contract": "PASS",
+      "repetition": 0,
+      "score_file": "reference-0.npz",
+      "score_sha256": "3f2be74336348b17fcb622053d4d62346c5ea63ceb83ffa9457893b657d68488",
+      "wall_seconds": 0.2908099410124123
+    },
+    {
+      "arm": "reference",
+      "evidence_dir": "results",
+      "incremental_peak_bytes": 1260002304,
+      "max_score_difference": 0.0,
+      "mean_score_difference": 0.0,
+      "metrics": {
+        "auprc": 0.6188845114999889,
+        "auroc": 0.9572167387150844,
+        "confusion_matrix_tn_fp_fn_tp": [
+          22922,
+          2800,
+          246,
+          2448
+        ],
+        "f1": 0.6164694031730044,
+        "precision": 0.46646341463414637,
+        "recall": 0.9086859688195991
+      },
+      "numerical_contract": "PASS",
+      "numerical_failure_message": null,
+      "numerical_violations": 0,
+      "parameters": 229708784,
+      "peak_allocated_bytes": 2187370496,
+      "peak_reserved_bytes": 3365928960,
+      "prediction_mismatches": 0,
+      "quality_contract": "PASS",
+      "repetition": 1,
+      "score_file": "reference-1.npz",
+      "score_sha256": "3f2be74336348b17fcb622053d4d62346c5ea63ceb83ffa9457893b657d68488",
+      "wall_seconds": 0.29300668300129473
+    },
+    {
+      "arm": "reference",
+      "evidence_dir": "results",
+      "incremental_peak_bytes": 1260002304,
+      "max_score_difference": 0.0,
+      "mean_score_difference": 0.0,
+      "metrics": {
+        "auprc": 0.6188845114999889,
+        "auroc": 0.9572167387150844,
+        "confusion_matrix_tn_fp_fn_tp": [
+          22922,
+          2800,
+          246,
+          2448
+        ],
+        "f1": 0.6164694031730044,
+        "precision": 0.46646341463414637,
+        "recall": 0.9086859688195991
+      },
+      "numerical_contract": "PASS",
+      "numerical_failure_message": null,
+      "numerical_violations": 0,
+      "parameters": 229708784,
+      "peak_allocated_bytes": 2187370496,
+      "peak_reserved_bytes": 3365928960,
+      "prediction_mismatches": 0,
+      "quality_contract": "PASS",
+      "repetition": 2,
+      "score_file": "reference-2.npz",
+      "score_sha256": "3f2be74336348b17fcb622053d4d62346c5ea63ceb83ffa9457893b657d68488",
+      "wall_seconds": 0.29264467605389655
+    },
+    {
+      "arm": "fused",
+      "evidence_dir": "quality_results",
+      "incremental_peak_bytes": 1259510784,
+      "max_score_difference": 7.0,
+      "mean_score_difference": 0.002691891829755633,
+      "metrics": {
+        "auprc": 0.6188842674551817,
+        "auroc": 0.9572167098530013,
+        "confusion_matrix_tn_fp_fn_tp": [
+          22922,
+          2800,
+          246,
+          2448
+        ],
+        "f1": 0.6164694031730044,
+        "precision": 0.46646341463414637,
+        "recall": 0.9086859688195991
+      },
+      "numerical_contract": "FAIL",
+      "numerical_failure_message": "\nNot equal to tolerance rtol=1e-05, atol=1e-06\n\nMismatched elements: 139 / 28416 (0.489%)\nMax absolute difference: 7.\nMax relative difference: 0.00015103\n x: array([0.027209, 0.029089, 0.02584 , ..., 0.034323, 0.026245, 0.043955],\n      dtype=float32)\n y: array([0.027209, 0.029089, 0.02584 , ..., 0.034323, 0.026245, 0.043955],\n      dtype=float32)",
+      "numerical_violations": 139,
+      "parameters": 173085680,
+      "peak_allocated_bytes": 1961304064,
+      "peak_reserved_bytes": 3061841920,
+      "prediction_mismatches": 0,
+      "quality_contract": "PASS",
+      "repetition": 0,
+      "score_file": "fused-0.npz",
+      "score_sha256": "579f33a218e99218d61c7c713c5aef89653080c1e5469e25acecb54d62a5685f",
+      "wall_seconds": 0.25976250891108066
+    },
+    {
+      "arm": "fused",
+      "evidence_dir": "quality_results",
+      "incremental_peak_bytes": 1259510784,
+      "max_score_difference": 7.0,
+      "mean_score_difference": 0.002691891829755633,
+      "metrics": {
+        "auprc": 0.6188842674551817,
+        "auroc": 0.9572167098530013,
+        "confusion_matrix_tn_fp_fn_tp": [
+          22922,
+          2800,
+          246,
+          2448
+        ],
+        "f1": 0.6164694031730044,
+        "precision": 0.46646341463414637,
+        "recall": 0.9086859688195991
+      },
+      "numerical_contract": "FAIL",
+      "numerical_failure_message": "\nNot equal to tolerance rtol=1e-05, atol=1e-06\n\nMismatched elements: 139 / 28416 (0.489%)\nMax absolute difference: 7.\nMax relative difference: 0.00015103\n x: array([0.027209, 0.029089, 0.02584 , ..., 0.034323, 0.026245, 0.043955],\n      dtype=float32)\n y: array([0.027209, 0.029089, 0.02584 , ..., 0.034323, 0.026245, 0.043955],\n      dtype=float32)",
+      "numerical_violations": 139,
+      "parameters": 173085680,
+      "peak_allocated_bytes": 1961304064,
+      "peak_reserved_bytes": 3061841920,
+      "prediction_mismatches": 0,
+      "quality_contract": "PASS",
+      "repetition": 1,
+      "score_file": "fused-1.npz",
+      "score_sha256": "579f33a218e99218d61c7c713c5aef89653080c1e5469e25acecb54d62a5685f",
+      "wall_seconds": 0.2586151430150494
+    },
+    {
+      "arm": "fused",
+      "evidence_dir": "quality_results",
+      "incremental_peak_bytes": 1259510784,
+      "max_score_difference": 7.0,
+      "mean_score_difference": 0.002691891829755633,
+      "metrics": {
+        "auprc": 0.6188842674551817,
+        "auroc": 0.9572167098530013,
+        "confusion_matrix_tn_fp_fn_tp": [
+          22922,
+          2800,
+          246,
+          2448
+        ],
+        "f1": 0.6164694031730044,
+        "precision": 0.46646341463414637,
+        "recall": 0.9086859688195991
+      },
+      "numerical_contract": "FAIL",
+      "numerical_failure_message": "\nNot equal to tolerance rtol=1e-05, atol=1e-06\n\nMismatched elements: 139 / 28416 (0.489%)\nMax absolute difference: 7.\nMax relative difference: 0.00015103\n x: array([0.027209, 0.029089, 0.02584 , ..., 0.034323, 0.026245, 0.043955],\n      dtype=float32)\n y: array([0.027209, 0.029089, 0.02584 , ..., 0.034323, 0.026245, 0.043955],\n      dtype=float32)",
+      "numerical_violations": 139,
+      "parameters": 173085680,
+      "peak_allocated_bytes": 1961304064,
+      "peak_reserved_bytes": 3061841920,
+      "prediction_mismatches": 0,
+      "quality_contract": "PASS",
+      "repetition": 2,
+      "score_file": "fused-2.npz",
+      "score_sha256": "579f33a218e99218d61c7c713c5aef89653080c1e5469e25acecb54d62a5685f",
+      "wall_seconds": 0.256492966087535
+    },
+    {
+      "arm": "reference_after",
+      "evidence_dir": "quality_results",
+      "incremental_peak_bytes": 1260002304,
+      "max_score_difference": 0.0,
+      "mean_score_difference": 0.0,
+      "metrics": {
+        "auprc": 0.6188845114999889,
+        "auroc": 0.9572167387150844,
+        "confusion_matrix_tn_fp_fn_tp": [
+          22922,
+          2800,
+          246,
+          2448
+        ],
+        "f1": 0.6164694031730044,
+        "precision": 0.46646341463414637,
+        "recall": 0.9086859688195991
+      },
+      "numerical_contract": "PASS",
+      "numerical_failure_message": null,
+      "numerical_violations": 0,
+      "parameters": 229708784,
+      "peak_allocated_bytes": 2188288000,
+      "peak_reserved_bytes": 3365928960,
+      "prediction_mismatches": 0,
+      "quality_contract": "PASS",
+      "repetition": 0,
+      "score_file": "reference_after-0.npz",
+      "score_sha256": "3f2be74336348b17fcb622053d4d62346c5ea63ceb83ffa9457893b657d68488",
+      "wall_seconds": 0.29440773697569966
+    }
+  ],
+  "status": "QUALITY_TRACK_EXECUTED"
+}

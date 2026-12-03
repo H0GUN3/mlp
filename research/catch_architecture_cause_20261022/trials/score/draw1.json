@@ -1,0 +1,102 @@
+{
+  "draw": 1,
+  "rng": 2022,
+  "variants": {
+    "isolated": {
+      "cost": {
+        "aggregation_seconds": 0.0,
+        "forward_windows": 13,
+        "peak_allocated_bytes": 255806976,
+        "seconds": 0.010653760051354766
+      },
+      "joint_gain": false,
+      "metric_delta": {
+        "auprc": 0.0,
+        "auroc": 0.0
+      },
+      "metrics": {
+        "auprc": 0.11366067789294752,
+        "auroc": 0.8375339771496761
+      },
+      "threshold": null
+    },
+    "isolated_consensus": {
+      "cost": {
+        "aggregation_seconds": 0.0022443559719249606,
+        "forward_windows": 2329,
+        "peak_allocated_bytes": 372431872,
+        "seconds": 0.5938437229488045
+      },
+      "joint_gain": true,
+      "metric_delta": {
+        "auprc": 0.0019067032352862723,
+        "auroc": 0.007259508077169796
+      },
+      "metrics": {
+        "auprc": 0.1155673811282338,
+        "auroc": 0.8447934852268459
+      },
+      "threshold": null
+    },
+    "isolated_reuse_only": {
+      "joint_gain": false,
+      "metric_delta": {
+        "auprc": -0.0004890177230549436,
+        "auroc": -0.00022098959139016383
+      },
+      "metrics": {
+        "auprc": 0.11317166016989258,
+        "auroc": 0.837312987558286
+      },
+      "threshold": null
+    },
+    "original": {
+      "cost": {
+        "aggregation_seconds": 0.0,
+        "forward_windows": 13,
+        "peak_allocated_bytes": 255806976,
+        "seconds": 0.008415531949140131
+      },
+      "joint_gain": false,
+      "metric_delta": {
+        "auprc": 0.0,
+        "auroc": 0.0
+      },
+      "metrics": {
+        "auprc": 0.11366067789294752,
+        "auroc": 0.8375339771496761
+      },
+      "threshold": null
+    },
+    "original_consensus": {
+      "cost": {
+        "aggregation_seconds": 0.0022279880940914154,
+        "forward_windows": 2329,
+        "peak_allocated_bytes": 372431872,
+        "seconds": 0.5796781121753156
+      },
+      "joint_gain": true,
+      "metric_delta": {
+        "auprc": 0.0019067032352862723,
+        "auroc": 0.007259508077169796
+      },
+      "metrics": {
+        "auprc": 0.1155673811282338,
+        "auroc": 0.8447934852268459
+      },
+      "threshold": null
+    },
+    "original_reuse_only": {
+      "joint_gain": false,
+      "metric_delta": {
+        "auprc": -0.0004826749747767062,
+        "auroc": -0.00021546485160539586
+      },
+      "metrics": {
+        "auprc": 0.11317800291817082,
+        "auroc": 0.8373185122980707
+      },
+      "threshold": null
+    }
+  }
+}

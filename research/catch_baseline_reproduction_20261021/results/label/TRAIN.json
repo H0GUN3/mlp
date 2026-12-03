@@ -1,0 +1,8 @@
+{
+  "best_validation_mse": 0.6636236310005188,
+  "checkpoint_sha256": "377237adba787609164039c46c8e4b3c0e7dd65c1271b47ac59c6b082ef5aa27",
+  "rng_policy": "saved state immediately after training; no reseeding before detection",
+  "status": "TRAINED",
+  "training_peak_allocated": 20151845888,
+  "training_seconds": 20.993147326051258
+}

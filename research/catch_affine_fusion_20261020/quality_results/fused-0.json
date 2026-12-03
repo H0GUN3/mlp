@@ -1,0 +1,11 @@
+{
+  "arm": "fused",
+  "incremental_peak_bytes": 1259510784,
+  "parameters": 173085680,
+  "peak_allocated_bytes": 1961304064,
+  "peak_reserved_bytes": 3061841920,
+  "repetition": 0,
+  "score_file": "fused-0.npz",
+  "score_sha256": "579f33a218e99218d61c7c713c5aef89653080c1e5469e25acecb54d62a5685f",
+  "wall_seconds": 0.25976250891108066
+}

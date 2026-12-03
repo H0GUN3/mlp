@@ -1,0 +1,59 @@
+{
+  "independent_confirmation": false,
+  "modes": {
+    "label": {
+      "combined": {
+        "joint_gain_observed": false,
+        "metrics": {
+          "affiliation_f1": 0.8405977866491765,
+          "auprc": 0.0964261544276437,
+          "auroc": 0.7614693597931538,
+          "f1": 0.1614906832298137
+        }
+      },
+      "frequency": {
+        "joint_gain_observed": false,
+        "metrics": {
+          "affiliation_f1": 0.33379101619204077,
+          "auprc": 0.08665080046604305,
+          "auroc": 0.764195818876931,
+          "f1": 0.035398230088495575
+        }
+      },
+      "temporal": {
+        "joint_gain_observed": false,
+        "metrics": {
+          "affiliation_f1": 0.8430752612928077,
+          "auprc": 0.09729760889589684,
+          "auroc": 0.7461326821506707,
+          "f1": 0.16049382716049385
+        }
+      }
+    },
+    "score": {
+      "combined": {
+        "joint_gain_observed": false,
+        "metrics": {
+          "auprc": 0.1133109252293003,
+          "auroc": 0.8373406112572098
+        }
+      },
+      "frequency": {
+        "joint_gain_observed": false,
+        "metrics": {
+          "auprc": 0.07930345287307312,
+          "auroc": 0.8181034673266889
+        }
+      },
+      "temporal": {
+        "joint_gain_observed": false,
+        "metrics": {
+          "auprc": 0.1065325217133779,
+          "auroc": 0.7800103865107954
+        }
+      }
+    }
+  },
+  "new_training_runs": 0,
+  "status": "COMPONENT_AUDIT_VERIFIED"
+}

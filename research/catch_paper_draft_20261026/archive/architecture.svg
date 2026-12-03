@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1880" height="1000" viewBox="0 0 1880 1000" role="img" aria-labelledby="figure-title figure-description">
+  <title id="figure-title">CATCH reconstruction-path replacement</title>
+  <desc id="figure-description">CalIt2 example, window length 192 and two channels. Exactly one frozen encoder applies RevIN normalization, full FFT and frequency patches, then a channel mask and Channel Transformer with attention across channels within each frequency patch. Its 23 patches of four features are flattened to 92 features per channel. The deployed path uses a shared linear 92-to-192 temporal decoder, inverse RevIN with the same window mean and standard deviation, and the original temporal and frequency anomaly scoring to produce a length-L score vector. Training-only dashed paths carry the same features to a frozen original reconstruction chain and ridge fitting. The normalized teacher time output is the ridge target. Only fitted W and b are transferred to the deployed decoder. Training split only, no anomaly labels, no encoder or teacher updates.</desc>
+  <defs>
+    <!-- Figure-local design system: semantic palette, type scale, 8-unit layout grid.
+         Palette classes are shared tokens; geometry remains directly editable. -->
+    <style>
+      text { font-family: "DejaVu Sans", sans-serif; fill: #142B45; }
+      .paper { fill: #FFFFFF; }
+      .neutral { fill: #F6F8FB; stroke: #A4B1C0; }
+      .encoder { fill: #EAF2FC; stroke: #2C629D; }
+      .encoder-stage { fill: #FFFFFF; stroke: #7C9FC7; }
+      .head { fill: #E5F5F1; stroke: #13776F; }
+      .teacher { fill: #FFF1E4; stroke: #B45B19; }
+      .training-region { fill: #FFFCF8; stroke: #C6AF99; stroke-dasharray: 8 8; }
+      .control { fill: #F6F8FB; stroke: #CBD3DD; }
+      .block { stroke-width: 2; }
+      .title { font-size: 36px; font-weight: 700; letter-spacing: -0.5px; }
+      .heading { font-size: 24px; font-weight: 700; }
+      .label { font-size: 22px; }
+      .body { font-size: 20px; }
+      .small { font-size: 18px; }
+      .math { font-size: 26px; font-style: italic; }
+      .section { font-size: 20px; font-weight: 700; letter-spacing: 1.5px; }
+      .bold { font-weight: 700; }
+      .center { text-anchor: middle; }
+      .right { text-anchor: end; }
+      .blue-text { fill: #2C629D; }
+      .teal-text { fill: #13776F; }
+      .orange-text { fill: #B45B19; }
+      .muted { fill: #4C6076; }
+      .flow { fill: none; stroke: #142B45; stroke-width: 3; stroke-linejoin: round; marker-end: url(#arrow-navy); }
+      .train-flow { fill: none; stroke: #B45B19; stroke-width: 3; stroke-dasharray: 8 8; stroke-linejoin: round; marker-end: url(#arrow-orange); }
+      .parameter-flow { fill: none; stroke: #13776F; stroke-width: 3; stroke-dasharray: 8 8; stroke-linejoin: round; marker-end: url(#arrow-teal); }
+      .trunk { marker-end: none; }
+      .navy-fill { fill: #142B45; }
+      .orange-fill { fill: #B45B19; }
+      .teal-fill { fill: #13776F; }
+    </style>
+    <marker id="arrow-navy" markerWidth="8" markerHeight="8" refX="8" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path class="navy-fill" d="M 0 0 L 8 4 L 0 8 Z"/>
+    </marker>
+    <marker id="arrow-orange" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path class="orange-fill" d="M 0 0 L 10 5 L 0 10 Z"/>
+    </marker>
+    <marker id="arrow-teal" markerWidth="10" markerHeight="10" refX="10" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path class="teal-fill" d="M 0 0 L 10 5 L 0 10 Z"/>
+    </marker>
+  </defs>
+
+  <rect class="paper" width="1880" height="1000"/>
+  <text class="title" x="48" y="64">CATCH reconstruction-path replacement</text>
+  <text class="label muted" x="48" y="104">CalIt2 example: L = 192, C = 2. All dimensions and parameter counts shown are example-specific.</text>
+  <g id="legend">
+    <path class="flow" d="M 1416 48 H 1472"/>
+    <text class="small" x="1488" y="54">Deployed inference</text>
+    <path class="train-flow" d="M 1416 88 H 1472"/>
+    <text class="small" x="1488" y="94">Training only</text>
+  </g>
+
+  <text class="section blue-text" x="48" y="168">DEPLOYED INFERENCE</text>
+  <text class="label right" x="1832" y="168"><tspan class="bold">54,220</tspan> deployed parameters = 36,364 backbone + 17,856 head</text>
+
+  <g id="input" data-shape="L,C">
+    <rect class="neutral block" x="48" y="296" width="128" height="80" rx="8"/>
+    <text class="heading center" x="112" y="328">Input X</text>
+    <text class="body center" x="112" y="356">L × C</text>
+    <text class="small center muted" x="112" y="416">192 × 2</text>
+  </g>
+
+  <g id="frozen-encoder" data-frozen="true" data-parameters="36364">
+    <rect class="encoder block" x="224" y="200" width="528" height="280" rx="8"/>
+    <text class="label bold blue-text" x="248" y="240">FROZEN CATCH ENCODER</text>
+    <g id="revin-normalization">
+      <rect class="encoder-stage block" x="248" y="280" width="120" height="112" rx="8"/>
+      <text class="body bold center" x="308" y="324">RevIN</text>
+      <text class="small center" x="308" y="352">normalize</text>
+    </g>
+    <g id="fft-frequency-patches">
+      <rect class="encoder-stage block" x="392" y="280" width="140" height="112" rx="8"/>
+      <text class="body bold center" x="462" y="312">Full FFT</text>
+      <text class="body center" x="462" y="344">frequency</text>
+      <text class="body center" x="462" y="372">patches</text>
+    </g>
+    <g id="channel-transformer">
+      <rect class="encoder-stage block" x="556" y="280" width="172" height="112" rx="8"/>
+      <text class="body center" x="642" y="312">Channel mask</text>
+      <text class="body bold center" x="642" y="344">+ Channel</text>
+      <text class="body bold center" x="642" y="372">Transformer</text>
+    </g>
+    <path id="normalization-to-fft" class="flow" data-source="revin-normalization" data-target="fft-frequency-patches" d="M 368 336 H 392"/>
+    <path id="fft-to-channel-transformer" class="flow" data-source="fft-frequency-patches" data-target="channel-transformer" d="M 532 336 H 556"/>
+    <text class="small center" x="488" y="432">Channel attention within each frequency patch</text>
+    <text class="small center muted" x="488" y="460">Not attention across time</text>
+  </g>
+
+  <g id="features-h" data-shape="C,92">
+    <rect class="neutral block" x="800" y="256" width="136" height="160" rx="8"/>
+    <text class="math bold center" x="868" y="284">h</text>
+    <text class="small center" x="868" y="312">23 patches</text>
+    <text class="small center" x="868" y="340">× 4 features</text>
+    <text class="small center" x="868" y="368">flatten → 92</text>
+    <text class="small center muted" x="868" y="400">per channel</text>
+  </g>
+
+  <g id="shared-linear-decoder" data-parameters="17856" data-shape="92,192">
+    <rect class="head block" x="984" y="256" width="208" height="160" rx="8"/>
+    <text class="label bold center teal-text" x="1088" y="288">Shared LINEAR</text>
+    <text class="body center" x="1088" y="316">temporal decoder</text>
+    <text class="math center" x="1088" y="352">W h + b</text>
+    <text class="label center" x="1088" y="392">92 → 192</text>
+    <text class="small center teal-text" x="1088" y="232">Same weights across channels</text>
+  </g>
+
+  <g id="inverse-revin">
+    <rect class="neutral block" x="1240" y="272" width="168" height="128" rx="8"/>
+    <text class="label bold center" x="1324" y="304">Inverse</text>
+    <text class="label bold center" x="1324" y="332">RevIN</text>
+    <text class="small center" x="1324" y="364">same window</text>
+    <text class="small center" x="1324" y="388">mean/std</text>
+  </g>
+
+  <g id="original-scoring">
+    <rect class="neutral block" x="1456" y="256" width="224" height="160" rx="8"/>
+    <text class="body bold center" x="1568" y="288">ORIGINAL</text>
+    <text class="label bold center" x="1568" y="316">anomaly scoring</text>
+    <text class="small center" x="1568" y="352">temporal + frequency</text>
+    <text class="small center muted" x="1568" y="380"><tspan x="1568">uses X +</tspan><tspan x="1568" dy="24">reconstruction</tspan></text>
+  </g>
+
+  <g id="score-vector" data-shape="L">
+    <rect class="neutral block" x="1728" y="280" width="104" height="112" rx="8"/>
+    <text class="body bold center" x="1780" y="312">Scores</text>
+    <text class="math center" x="1780" y="344">s</text>
+    <text class="small center" x="1780" y="376">length L</text>
+    <text class="small center muted" x="1780" y="432">192, not C</text>
+  </g>
+
+  <g id="deployed-connections">
+    <path id="input-to-encoder" class="flow" data-source="input" data-target="revin-normalization" d="M 176 336 H 248"/>
+    <path id="encoder-to-h" class="flow" data-source="channel-transformer" data-target="features-h" d="M 728 336 H 800"/>
+    <path id="h-to-linear" class="flow" data-source="features-h" data-target="shared-linear-decoder" d="M 936 336 H 984"/>
+    <path id="linear-to-inverse" class="flow" data-source="shared-linear-decoder" data-target="inverse-revin" d="M 1192 336 H 1240"/>
+    <path id="inverse-to-scoring" class="flow" data-source="inverse-revin" data-target="original-scoring" d="M 1408 336 H 1456"/>
+    <path id="scoring-to-s" class="flow" data-source="original-scoring" data-target="score-vector" d="M 1680 336 H 1728"/>
+  </g>
+
+  <g id="training-only">
+    <rect class="training-region block" x="224" y="576" width="1456" height="264" rx="8"/>
+    <text class="section orange-text" x="248" y="612">TRAINING ONLY</text>
+
+    <g id="frozen-original-reconstruction" data-frozen="true">
+      <rect class="teacher block" x="352" y="640" width="752" height="168" rx="8"/>
+      <text class="label bold orange-text" x="376" y="676">FROZEN original reconstruction chain</text>
+      <text class="label" x="376" y="716">Per-patch expansion 4 → 512</text>
+      <text class="label" x="376" y="752">Real/imag projections + two residual MLP heads</text>
+      <text class="label" x="376" y="788">iFFT → learned real/imag fusion</text>
+    </g>
+
+    <g id="ridge-fitting" data-learned-output="W,b">
+      <rect class="teacher block" x="1248" y="640" width="384" height="168" rx="8"/>
+      <text class="heading center orange-text" x="1440" y="680">Ridge fitting</text>
+      <text class="label center" x="1440" y="716">Inputs: h, y_T</text>
+      <text class="body center" x="1440" y="752">Training split only</text>
+      <text class="body center" x="1440" y="784">No anomaly labels</text>
+    </g>
+
+    <path id="teacher-to-ridge" class="train-flow" data-source="frozen-original-reconstruction" data-target="ridge-fitting" d="M 1104 724 H 1248"/>
+    <text class="math center" x="1176" y="700">y_T</text>
+    <text class="small center" x="1176" y="760">normalized</text>
+    <text class="small center" x="1176" y="784">time output</text>
+  </g>
+
+  <g id="training-connections">
+    <path id="h-training-trunk" class="train-flow trunk" data-source="features-h" data-target="h-training-fork" d="M 868 416 V 552"/>
+    <circle id="h-training-fork" class="orange-fill" cx="868" cy="552" r="4"/>
+    <path id="h-to-teacher" class="train-flow" data-source="h-training-fork" data-target="frozen-original-reconstruction" d="M 868 552 V 640"/>
+    <path id="h-to-ridge" class="train-flow" data-source="h-training-fork" data-target="ridge-fitting" d="M 868 552 H 1344 V 640"/>
+    <text class="body orange-text center" x="1112" y="540">h (features)</text>
+    <path id="ridge-to-linear-parameters" class="parameter-flow" data-source="ridge-fitting" data-target="shared-linear-decoder" data-payload="W,b" d="M 1536 640 V 488 H 1088 V 416"/>
+    <text class="label bold teal-text center" x="1312" y="476">W, b only</text>
+    <text class="small teal-text center" x="1312" y="520">load fitted weights</text>
+  </g>
+
+  <g id="target-control">
+    <rect class="control block" x="224" y="880" width="1456" height="64" rx="8"/>
+    <text class="label" x="248" y="920"><tspan class="bold">Target control:</tspan> same h and decoder; target = normalized input instead of y_T.</text>
+  </g>
+  <text class="small muted center" x="940" y="984">One retained encoder. Encoder and teacher remain frozen; ridge fitting learns only W and b. No teacher decoder in deployed inference.</text>
+</svg>

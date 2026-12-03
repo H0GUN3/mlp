@@ -1,0 +1,13 @@
+{
+  "arm": "device",
+  "incremental_peak_bytes": 1260677120,
+  "native_windows": 148,
+  "peak_allocated_bytes": 3106887680,
+  "peak_reserved_bytes": 4276092928,
+  "repetition": 2,
+  "score_file": "device-2.npz",
+  "score_file_sha256": "3f2be74336348b17fcb622053d4d62346c5ea63ceb83ffa9457893b657d68488",
+  "scored_rows": 28416,
+  "unscored_native_tail_rows": 63,
+  "wall_seconds": 0.29700925201177597
+}

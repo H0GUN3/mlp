@@ -1,0 +1,23 @@
+{
+  "status": "QUALITY_ACCEPTED_NUMERICAL_CONTRACT_FAILED",
+  "report_sha256": "5380353742958389683e5248cdc08cf9ab32e6578ca20c52f7c482a82bb4533e",
+  "quality_verify_sha256": "8d71f5068597b3583a47194595b12dafbacb798053b8f3b8a66eaa9ef7b54df8",
+  "original_failure_preserved": true,
+  "binary_failure_hash_evidence": "quality_results/VERIFY.json: prior_failure_unchanged",
+  "user_criterion_amendment_recorded": true,
+  "source_transform_unit_tests": 3,
+  "quality_contract_unit_tests": 4,
+  "configured_pyright_errors": 0,
+  "configured_pyright_warnings": 0,
+  "accepted_measured_passes": 7,
+  "new_fused_measured_passes": 3,
+  "reused_reference_passes": 3,
+  "reloaded_reference_controls": 1,
+  "scored_points_per_pass": 28416,
+  "prediction_mismatches": 0,
+  "initial_numerical_track_exit_code": 1,
+  "quality_track_exit_code": 0,
+  "quality_track_monitor": "mon_C844VCCK03K7WVCV",
+  "new_training_runs": 0,
+  "scope": "One fixed model, series, GPU and threshold; no standard-compiler or novelty claim."
+}

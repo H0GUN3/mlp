@@ -1,0 +1,76 @@
+{
+  "arm": "linear",
+  "draw": 2,
+  "native": {
+    "alarm_disagreements": 14,
+    "confusion": {
+      "fn": 62,
+      "fp": 71,
+      "tn": 2375,
+      "tp": 12
+    },
+    "cost": {
+      "aggregation_seconds": 0.008848741999827325,
+      "forward_windows": 4167,
+      "peak_allocated_bytes": 139290624,
+      "seconds": 0.47281248890794814
+    },
+    "event_hits": 9,
+    "metric_delta": {
+      "affiliation_f1": 0.004101977493078057,
+      "auprc": 3.7803259821320156e-05,
+      "auroc": 0.0005966718967537199,
+      "f1": 0.003797919056850091,
+      "precision": 0.006647278770253423,
+      "recall": 0.0
+    },
+    "metrics": {
+      "affiliation_f1": 0.8409140504621992,
+      "auprc": 0.0965849539575656,
+      "auroc": 0.7621157543479702,
+      "f1": 0.15286624203821655,
+      "precision": 0.14457831325301204,
+      "recall": 0.16216216216216217
+    },
+    "quality_non_degradation": true,
+    "score_mae": 0.03375255257691233,
+    "score_max_error": 0.3342149257659912,
+    "threshold": 3.7701047372817986
+  },
+  "v0": {
+    "alarm_disagreements": 8,
+    "confusion": {
+      "fn": 66,
+      "fp": 72,
+      "tn": 2374,
+      "tp": 8
+    },
+    "cost": {
+      "aggregation_seconds": 0.0044678510166704655,
+      "forward_windows": 4154,
+      "peak_allocated_bytes": 139290624,
+      "seconds": 0.46295425097923726
+    },
+    "event_hits": 6,
+    "metric_delta": {
+      "affiliation_f1": 0.012712090200481474,
+      "auprc": -0.00014807257145046937,
+      "auroc": -0.0012596406709242114,
+      "f1": 0.0038961038961038974,
+      "precision": 0.0069767441860465185,
+      "recall": 0.0
+    },
+    "metrics": {
+      "affiliation_f1": 0.7648807263221661,
+      "auprc": 0.11128292875962668,
+      "auroc": 0.7914410731254559,
+      "f1": 0.1038961038961039,
+      "precision": 0.1,
+      "recall": 0.10810810810810811
+    },
+    "quality_non_degradation": false,
+    "score_mae": 0.015113197136680082,
+    "score_max_error": 0.16487596308191588,
+    "threshold": 3.572972820853713
+  }
+}

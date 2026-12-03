@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "monitor": "mon_HG0ETWP912S9ZAJF",
+  "exit_code": 0,
+  "configured_pyright": {
+    "command": "pyright --project pyrightconfig.json",
+    "errors": 0,
+    "warnings": 0
+  },
+  "unittest": {
+    "tests": 5,
+    "full_fft_comparisons": 32,
+    "devices": ["cpu", "cuda"],
+    "rtol": 0.00001,
+    "atol": 0.000001,
+    "equal_nan": true,
+    "other_coverage": [
+      "factory restoration after an injected failure",
+      "invalid arm rejection",
+      "wrong-window rejection",
+      "confusion-matrix metrics and no-alarm case"
+    ]
+  },
+  "code_sha256": {
+    "optimized.py": "bf223f3902c4905bbdff15b148dfcec5a6b3648936960b9b8398085d1ed72ed2",
+    "experiment.py": "5fee53cae335ef41c74e6a071b61e912dadf41919c170ecee2fd4c20c7ae915d",
+    "test_optimized.py": "e7f98225eef24c2e5f2cb79d3d27b8ddb0e97a6799196cac6eec5a760467c585",
+    "verify.py": "9f9fc732f07613fdbb801c9c9412022fbb8cb03958a557cf961cc26d8a45fd5f",
+    "config.json": "8c8c61f565f092da91f634155aa96a01f42e3772a1a33e307fc9fc0226c08571"
+  },
+  "limitations": [
+    "The workspace language server uses a different environment and reports unresolved imports; the explicitly configured project Pyright passes.",
+    "This receipt does not establish trained-model or real-data equivalence; results/VERIFY.json is required for that."
+  ]
+}

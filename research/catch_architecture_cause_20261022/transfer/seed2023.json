@@ -1,0 +1,54 @@
+{
+  "independent_scatter_pass": true,
+  "seed": 2023,
+  "variants": {
+    "consensus": {
+      "cost": {
+        "aggregation_seconds": 0.04532409901730716,
+        "forward_windows": 28288,
+        "peak_allocated_bytes": 2187320832,
+        "seconds": 54.019986557075754
+      },
+      "joint_gain": true,
+      "metric_delta": {
+        "auprc": 0.08947137139991468,
+        "auroc": 0.018410199121241866
+      },
+      "metrics": {
+        "auprc": 0.7081157109897742,
+        "auroc": 0.9756219591270189
+      },
+      "threshold": null
+    },
+    "original": {
+      "cost": {
+        "aggregation_seconds": 0,
+        "forward_windows": 148,
+        "peak_allocated_bytes": 2187320832,
+        "seconds": 0.27999482303857803
+      },
+      "joint_gain": false,
+      "metric_delta": {
+        "auprc": 0.0,
+        "auroc": 0.0
+      },
+      "metrics": {
+        "auprc": 0.6186443395898595,
+        "auroc": 0.957211760005777
+      },
+      "threshold": null
+    },
+    "reuse_only": {
+      "joint_gain": false,
+      "metric_delta": {
+        "auprc": -0.0002720513249241385,
+        "auroc": -0.00013490137566496418
+      },
+      "metrics": {
+        "auprc": 0.6183722882649354,
+        "auroc": 0.957076858630112
+      },
+      "threshold": null
+    }
+  }
+}

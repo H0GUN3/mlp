@@ -1,0 +1,26 @@
+{
+  "arm": "affine",
+  "confusion": {
+    "fn": 62,
+    "fp": 76,
+    "tn": 2370,
+    "tp": 12
+  },
+  "cost": {
+    "peak_allocated_bytes": 2392336384,
+    "peak_reserved_bytes": 2428502016,
+    "seconds": 1.0321103839669377
+  },
+  "draw": 1,
+  "event_hits": 8,
+  "metrics": {
+    "affiliation_f1": 0.8002591622685715,
+    "auprc": 0.09689804057786572,
+    "auroc": 0.7616074782877726,
+    "f1": 0.14814814814814814,
+    "precision": 0.13636363636363635,
+    "recall": 0.16216216216216217
+  },
+  "quality_non_degradation": true,
+  "threshold": 3.7143296813964843
+}

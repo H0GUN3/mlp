@@ -1,0 +1,93 @@
+{
+  "new_model_runs": 0,
+  "results": {
+    "CalIt2_label": {
+      "after_existing_affine_fusion": 562242156,
+      "channels": 2,
+      "compact_flattened_width": 92,
+      "depth": 3,
+      "expanded_patch_width": 512,
+      "ffn_hidden": 256,
+      "flattened_head_width": 11776,
+      "groups": {
+        "channel_transformer_including_projection": 38860,
+        "get_r_get_i": 525312,
+        "ircom": 73920,
+        "mask_generator": 64,
+        "revin": 0,
+        "two_reconstruction_heads": 836638080,
+        "unused_norm_rfftlayer_final": 147488
+      },
+      "head_dimension": 32,
+      "heads": 16,
+      "patches": 23,
+      "reconstruction_head_fraction": 0.9990618321675349,
+      "remaining_dense_fraction_after_fusion": 0.9866634902417385,
+      "remaining_second_third_dense_parameters": 554743808,
+      "scope": "Exact parameter accounting, not measured kernel time or trained-weight rank.",
+      "single_head_square_weight_count": 138674176,
+      "total": 837423724,
+      "transformer_width": 4,
+      "window": 192
+    },
+    "CalIt2_score": {
+      "after_existing_affine_fusion": 49105696,
+      "channels": 2,
+      "compact_flattened_width": 1536,
+      "depth": 2,
+      "expanded_patch_width": 256,
+      "ffn_hidden": 128,
+      "flattened_head_width": 3072,
+      "groups": {
+        "channel_transformer_including_projection": 368256,
+        "get_r_get_i": 131584,
+        "ircom": 73920,
+        "mask_generator": 64,
+        "revin": 0,
+        "two_reconstruction_heads": 57821568,
+        "unused_norm_rfftlayer_final": 147488
+      },
+      "head_dimension": 32,
+      "heads": 8,
+      "patches": 12,
+      "reconstruction_head_fraction": 0.9876789115943733,
+      "remaining_dense_fraction_after_fusion": 0.7689744179575421,
+      "remaining_second_third_dense_parameters": 37761024,
+      "scope": "Exact parameter accounting, not measured kernel time or trained-weight rank.",
+      "single_head_square_weight_count": 9437184,
+      "total": 58542880,
+      "transformer_width": 128,
+      "window": 192
+    },
+    "SMD_machine_1_1": {
+      "after_existing_affine_fusion": 173085680,
+      "channels": 38,
+      "compact_flattened_width": 1536,
+      "depth": 3,
+      "expanded_patch_width": 256,
+      "ffn_hidden": 128,
+      "flattened_head_width": 6144,
+      "groups": {
+        "channel_transformer_including_projection": 466240,
+        "get_r_get_i": 131584,
+        "ircom": 73920,
+        "mask_generator": 608,
+        "revin": 0,
+        "two_reconstruction_heads": 228888960,
+        "unused_norm_rfftlayer_final": 147472
+      },
+      "head_dimension": 32,
+      "heads": 16,
+      "patches": 24,
+      "reconstruction_head_fraction": 0.9964310289501163,
+      "remaining_dense_fraction_after_fusion": 0.8725130813825847,
+      "remaining_second_third_dense_parameters": 151019520,
+      "scope": "Exact parameter accounting, not measured kernel time or trained-weight rank.",
+      "single_head_square_weight_count": 37748736,
+      "total": 229708784,
+      "transformer_width": 64,
+      "window": 192
+    }
+  },
+  "status": "PASS"
+}

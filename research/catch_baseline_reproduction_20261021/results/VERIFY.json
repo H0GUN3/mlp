@@ -1,0 +1,29 @@
+{
+  "all_published_displayed_values_match": false,
+  "not_a_statistical_equivalence_test": true,
+  "paper_batch_and_environment_differences_remain": true,
+  "results": {
+    "label": {
+      "displayed_value_match": false,
+      "gap_percentage_points": 0.5597786649176539,
+      "metric": "Affiliated-F1",
+      "observed": 0.8405977866491765,
+      "paper": 0.835,
+      "tail_anomalies": 0,
+      "tail_padding": 24
+    },
+    "score": {
+      "displayed_value_match": false,
+      "gap_percentage_points": -0.06593887427901457,
+      "metric": "AUROC",
+      "observed": 0.8373406112572098,
+      "paper": 0.838,
+      "tail_anomalies": 0,
+      "tail_padding": 24
+    }
+  },
+  "single_training_per_recipe": true,
+  "source_and_data_unchanged": true,
+  "status": "SAVED_OUTPUT_VERIFICATION_PASS",
+  "unit": "CalIt2 full test set, two distinct released recipes"
+}

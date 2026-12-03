@@ -10,6 +10,17 @@
 !.gitignore
 # Final CATCH journal-extension results are published as source data for SUMMARY.md.
 !research/catch_journal_ext_20261116/results/*.json
+# Conference-stage result JSON, the final benchmark log, and the final paper with its figures (no slides).
+!research/catch_*_202610*/**/*.json
+!research/catch_decoder_target_audit_20261024/BENCHMARK.log
+!research/catch_paper_draft_20261026/CATCH_PAPER_FINAL.pdf
+!research/catch_paper_draft_20261026/archive/architecture.png
+!research/catch_paper_draft_20261026/archive/architecture.svg
+!research/catch_paper_draft_20261026/archive/figures/*-selected-condition3-v5.*
+research/catch_*/environment/
+# Local tracebacks and absolute-path manifests stay private.
+research/catch_affine_fusion_20261020/results/FAILURE.json
+research/catch_decoder_target_audit_20261024/IMMUTABLE.json
 .*
 !.gitignore
 .venv*/

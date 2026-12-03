@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "profile_monitor": "mon_A9J3G7NJQ0ZJA7G9",
+  "profile_exit_code": 0,
+  "configured_pyright_errors": 0,
+  "configured_pyright_warnings": 0,
+  "score_points": 28416,
+  "profiled_passes": 2,
+  "reference_passes": 2,
+  "warmup_passes": 1,
+  "new_training_runs": 0,
+  "actual_model_rewrite_runs": 0,
+  "profile_prediction_mismatches": 0,
+  "profile_max_score_difference": 0,
+  "contract_sha256": "5415fd87b98bee2603c5204226100235c0d6d1fa893dbc3309a394379deedded",
+  "literature_sha256": "76bc9c8c95cab6dd29ecb8f16fd0878887166b3a449a01a43e848f35a004ff8e",
+  "profile_code_sha256": "81c3c63e10e3bf1a66a124f277df35156b0dacfb92192170e9d6c77ba82d4433",
+  "recommended_next_gate": "Small actual-weight affine-block equivalence check; no full experiment or novelty claim yet."
+}

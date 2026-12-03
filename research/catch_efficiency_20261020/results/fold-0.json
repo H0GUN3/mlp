@@ -1,0 +1,13 @@
+{
+  "arm": "fold",
+  "incremental_peak_bytes": 1260677120,
+  "native_windows": 148,
+  "peak_allocated_bytes": 3106887680,
+  "peak_reserved_bytes": 3372220416,
+  "repetition": 0,
+  "score_file": "fold-0.npz",
+  "score_file_sha256": "0c1c473f96bc93c2547e0443bd1a290bcf5722c4472595eda32e5c334cc4d053",
+  "scored_rows": 28416,
+  "unscored_native_tail_rows": 63,
+  "wall_seconds": 0.2934477439848706
+}

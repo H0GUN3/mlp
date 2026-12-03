@@ -1,0 +1,18 @@
+{
+  "head_f1": {
+    "composition_peak_allocated_bytes": 363307520,
+    "composition_seconds": 0.07101503200829029,
+    "fused_weight_shape": [
+      3072,
+      1536
+    ]
+  },
+  "head_f2": {
+    "composition_peak_allocated_bytes": 382206464,
+    "composition_seconds": 0.005598405026830733,
+    "fused_weight_shape": [
+      3072,
+      1536
+    ]
+  }
+}

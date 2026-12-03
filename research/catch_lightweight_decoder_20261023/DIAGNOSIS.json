@@ -1,0 +1,368 @@
+{
+  "checkpoint_sha256": "377237adba787609164039c46c8e4b3c0e7dd65c1271b47ac59c6b082ef5aa27",
+  "code_sha256": {
+    "diagnose.py": "d4ea03f48753ec7f82b6703caad9f8bbcfc9e7b22cf9405f85043526165d049d",
+    "runtime.py": "fc79bdced2d2241aa23f5fe61c7136a6f4d78469cc1d2ceb69d63963e5963709",
+    "shared.py": "96d873b871542e91b13c0414d7650208bd9e723ccb0e06a88a54cc6519717e03"
+  },
+  "context_interventions": {
+    "scope": "Training-only interventions. Fixed statistics alter input conditioning; circular shifts change boundary/phase. Not an additive or decoder-only causal decomposition.",
+    "summaries": {
+      "circular_fixed_stats": {
+        "mean_across_context_std": 0.14050582133699074,
+        "median_across_context_std": 0.10714276256753943,
+        "median_rng_std": 0.0018915403416560914
+      },
+      "fixed_stats": {
+        "mean_across_context_std": 0.17886791228637916,
+        "median_across_context_std": 0.12784703314994916,
+        "median_rng_std": 0.002686144572942408
+      },
+      "natural": {
+        "mean_across_context_std": 0.21707297151608124,
+        "median_across_context_std": 0.15923465106477003,
+        "median_rng_std": 0.0025058730498747047
+      }
+    }
+  },
+  "linear_feasibility": {
+    "fraction_mean_baseline_mse": 0.030564777162777598,
+    "ridge": 0.6862845223024495,
+    "scope": "Teacher fidelity on chronological validation; no test scoring or anomaly-label use.",
+    "training_rows": 256,
+    "validation_mean_only_mse": 0.09573098574337074,
+    "validation_rows": 256,
+    "validation_teacher_mse": 0.002925996246819166
+  },
+  "new_training_runs": 0,
+  "original_replay": {
+    "max_score_difference": 0.0,
+    "metric_delta": {
+      "auprc": 0.0,
+      "auroc": 0.0
+    },
+    "metrics": {
+      "affiliation_f1": 0.8405977866491765,
+      "auprc": 0.0964261544276437,
+      "auroc": 0.7614693597931538,
+      "f1": 0.1614906832298137,
+      "precision": 0.14942528735632185,
+      "recall": 0.17567567567567569
+    },
+    "numerical_pass": true,
+    "numerical_violations": 0,
+    "prediction_mismatches": 0,
+    "quality_pass": true
+  },
+  "profiles": {
+    "original": {
+      "instrumented": {
+        "gpu_median_ms": 28.73651123046875,
+        "raw": [
+          {
+            "gpu_ms": 28.707839965820312,
+            "stages_ms": {
+              "channel_transformer": 4.538303852081299,
+              "frequency_scoring": 0.7086079716682434,
+              "imag_projection": 0.21094399690628052,
+              "imag_reconstruction_head": 10.65062427520752,
+              "ircom": 0.015359999611973763,
+              "mask": 0.7761920094490051,
+              "real_projection": 0.2529279887676239,
+              "real_reconstruction_head": 10.861568450927734,
+              "revin": 0.2631680043414235
+            },
+            "wall_ms": 28.763111913576722
+          },
+          {
+            "gpu_ms": 30.15167999267578,
+            "stages_ms": {
+              "channel_transformer": 4.529151916503906,
+              "frequency_scoring": 0.7106559872627258,
+              "imag_projection": 0.2252800017595291,
+              "imag_reconstruction_head": 11.374591827392578,
+              "ircom": 0.015359999611973763,
+              "mask": 0.7260159850120544,
+              "real_projection": 0.26611199975013733,
+              "real_reconstruction_head": 11.664383888244629,
+              "revin": 0.23654399532824755
+            },
+            "wall_ms": 30.197763931937516
+          },
+          {
+            "gpu_ms": 28.672000885009766,
+            "stages_ms": {
+              "channel_transformer": 4.406271934509277,
+              "frequency_scoring": 0.7096319794654846,
+              "imag_projection": 0.21094399690628052,
+              "imag_reconstruction_head": 10.93836784362793,
+              "ircom": 0.014336000196635723,
+              "mask": 0.6185920238494873,
+              "real_projection": 0.24985599517822266,
+              "real_reconstruction_head": 10.94655990600586,
+              "revin": 0.20787200052291155
+            },
+            "wall_ms": 28.71592401061207
+          },
+          {
+            "gpu_ms": 28.89507293701172,
+            "stages_ms": {
+              "channel_transformer": 4.3858561515808105,
+              "frequency_scoring": 0.7137280106544495,
+              "imag_projection": 0.21094399690628052,
+              "imag_reconstruction_head": 11.126784324645996,
+              "ircom": 0.015359999611973763,
+              "mask": 0.6379520297050476,
+              "real_projection": 0.25702399015426636,
+              "real_reconstruction_head": 10.94655990600586,
+              "revin": 0.2109439941123128
+            },
+            "wall_ms": 28.93947996199131
+          },
+          {
+            "gpu_ms": 28.73651123046875,
+            "stages_ms": {
+              "channel_transformer": 4.4759039878845215,
+              "frequency_scoring": 0.7096319794654846,
+              "imag_projection": 0.21401600539684296,
+              "imag_reconstruction_head": 10.785792350769043,
+              "ircom": 0.01532800029963255,
+              "mask": 0.6583359837532043,
+              "real_projection": 0.2539519965648651,
+              "real_reconstruction_head": 11.034624099731445,
+              "revin": 0.2119679949246347
+            },
+            "wall_ms": 28.776141931302845
+          }
+        ],
+        "reconstruction_fraction_median": 0.7632856819935305,
+        "stages_median_ms": {
+          "channel_transformer": 4.4759039878845215,
+          "frequency_scoring": 0.7096319794654846,
+          "imag_projection": 0.21094399690628052,
+          "imag_reconstruction_head": 10.93836784362793,
+          "ircom": 0.015359999611973763,
+          "mask": 0.6583359837532043,
+          "real_projection": 0.2539519965648651,
+          "real_reconstruction_head": 10.94655990600586,
+          "revin": 0.2119679949246347
+        },
+        "wall_median_ms": 28.776141931302845
+      },
+      "uninstrumented": {
+        "gpu_median_ms": 27.795455932617188,
+        "raw": [
+          {
+            "gpu_ms": 26.44259262084961,
+            "stages_ms": {},
+            "wall_ms": 26.48142201360315
+          },
+          {
+            "gpu_ms": 27.54355239868164,
+            "stages_ms": {},
+            "wall_ms": 27.580396970734
+          },
+          {
+            "gpu_ms": 28.474367141723633,
+            "stages_ms": {},
+            "wall_ms": 28.511648066341877
+          },
+          {
+            "gpu_ms": 27.795455932617188,
+            "stages_ms": {},
+            "wall_ms": 27.839676942676306
+          },
+          {
+            "gpu_ms": 29.283327102661133,
+            "stages_ms": {},
+            "wall_ms": 29.330321005545557
+          }
+        ],
+        "reconstruction_fraction_median": null,
+        "stages_median_ms": {},
+        "wall_median_ms": 27.839676942676306
+      }
+    },
+    "without_aux": {
+      "instrumented": {
+        "gpu_median_ms": 27.98374366760254,
+        "raw": [
+          {
+            "gpu_ms": 28.264448165893555,
+            "stages_ms": {
+              "channel_transformer": 3.84716796875,
+              "frequency_scoring": 0.7106559872627258,
+              "imag_projection": 0.21196800470352173,
+              "imag_reconstruction_head": 10.537983894348145,
+              "ircom": 0.014336000196635723,
+              "mask": 0.9655680060386658,
+              "real_projection": 0.26521599292755127,
+              "real_reconstruction_head": 10.784768104553223,
+              "revin": 0.36764800269156694
+            },
+            "wall_ms": 28.360481024719775
+          },
+          {
+            "gpu_ms": 29.862911224365234,
+            "stages_ms": {
+              "channel_transformer": 3.836927890777588,
+              "frequency_scoring": 0.7127040028572083,
+              "imag_projection": 0.22630399465560913,
+              "imag_reconstruction_head": 11.367424011230469,
+              "ircom": 0.014527999795973301,
+              "mask": 0.9625599980354309,
+              "real_projection": 0.2682879865169525,
+              "real_reconstruction_head": 11.599871635437012,
+              "revin": 0.3584960075095296
+            },
+            "wall_ms": 29.94508296251297
+          },
+          {
+            "gpu_ms": 27.33558464050293,
+            "stages_ms": {
+              "channel_transformer": 2.8917760848999023,
+              "frequency_scoring": 0.7137280106544495,
+              "imag_projection": 0.21299199759960175,
+              "imag_reconstruction_head": 10.835968017578125,
+              "ircom": 0.014336000196635723,
+              "mask": 0.7637760043144226,
+              "real_projection": 0.2519040107727051,
+              "real_reconstruction_head": 10.93017578125,
+              "revin": 0.291007992811501
+            },
+            "wall_ms": 27.403866057284176
+          },
+          {
+            "gpu_ms": 27.98374366760254,
+            "stages_ms": {
+              "channel_transformer": 2.879487991333008,
+              "frequency_scoring": 0.7157760262489319,
+              "imag_projection": 0.2088959962129593,
+              "imag_reconstruction_head": 11.240447998046875,
+              "ircom": 0.015359999611973763,
+              "mask": 0.7864320278167725,
+              "real_projection": 0.24985599517822266,
+              "real_reconstruction_head": 11.16262435913086,
+              "revin": 0.2793920012190938
+            },
+            "wall_ms": 28.038177988491952
+          },
+          {
+            "gpu_ms": 27.629568099975586,
+            "stages_ms": {
+              "channel_transformer": 2.8866560459136963,
+              "frequency_scoring": 0.7127040028572083,
+              "imag_projection": 0.21503999829292297,
+              "imag_reconstruction_head": 10.993663787841797,
+              "ircom": 0.014336000196635723,
+              "mask": 0.7678400278091431,
+              "real_projection": 0.25600001215934753,
+              "real_reconstruction_head": 11.141119956970215,
+              "revin": 0.23763200361281633
+            },
+            "wall_ms": 27.675828896462917
+          }
+        ],
+        "reconstruction_fraction_median": 0.7962567504986666,
+        "stages_median_ms": {
+          "channel_transformer": 2.8917760848999023,
+          "frequency_scoring": 0.7127040028572083,
+          "imag_projection": 0.21299199759960175,
+          "imag_reconstruction_head": 10.993663787841797,
+          "ircom": 0.014336000196635723,
+          "mask": 0.7864320278167725,
+          "real_projection": 0.25600001215934753,
+          "real_reconstruction_head": 11.141119956970215,
+          "revin": 0.291007992811501
+        },
+        "wall_median_ms": 28.038177988491952
+      },
+      "uninstrumented": {
+        "gpu_median_ms": 27.50668716430664,
+        "raw": [
+          {
+            "gpu_ms": 26.494911193847656,
+            "stages_ms": {},
+            "wall_ms": 26.53196093160659
+          },
+          {
+            "gpu_ms": 27.991039276123047,
+            "stages_ms": {},
+            "wall_ms": 28.033236972987652
+          },
+          {
+            "gpu_ms": 27.50668716430664,
+            "stages_ms": {},
+            "wall_ms": 27.55151002202183
+          },
+          {
+            "gpu_ms": 27.33260726928711,
+            "stages_ms": {},
+            "wall_ms": 27.372522046789527
+          },
+          {
+            "gpu_ms": 27.862016677856445,
+            "stages_ms": {},
+            "wall_ms": 27.898996020667255
+          }
+        ],
+        "reconstruction_fraction_median": null,
+        "stages_median_ms": {},
+        "wall_median_ms": 27.55151002202183
+      }
+    }
+  },
+  "sampled_activation_ranks": {
+    "head_f1_input_linear2": {
+      "feature_width": 11776,
+      "rank_95_energy": 72,
+      "rank_99_energy": 161,
+      "samples": 256,
+      "scope": "Sampled centered activation covariance; not full learned-weight rank."
+    },
+    "head_f1_input_linear3": {
+      "feature_width": 11776,
+      "rank_95_energy": 90,
+      "rank_99_energy": 188,
+      "samples": 256,
+      "scope": "Sampled centered activation covariance; not full learned-weight rank."
+    },
+    "head_f1_input_linear4": {
+      "feature_width": 11776,
+      "rank_95_energy": 90,
+      "rank_99_energy": 188,
+      "samples": 256,
+      "scope": "Sampled centered activation covariance; not full learned-weight rank."
+    },
+    "head_f2_input_linear2": {
+      "feature_width": 11776,
+      "rank_95_energy": 71,
+      "rank_99_energy": 161,
+      "samples": 256,
+      "scope": "Sampled centered activation covariance; not full learned-weight rank."
+    },
+    "head_f2_input_linear3": {
+      "feature_width": 11776,
+      "rank_95_energy": 89,
+      "rank_99_energy": 187,
+      "samples": 256,
+      "scope": "Sampled centered activation covariance; not full learned-weight rank."
+    },
+    "head_f2_input_linear4": {
+      "feature_width": 11776,
+      "rank_95_energy": 90,
+      "rank_99_energy": 188,
+      "samples": 256,
+      "scope": "Sampled centered activation covariance; not full learned-weight rank."
+    },
+    "latent": {
+      "feature_width": 92,
+      "rank_95_energy": 52,
+      "rank_99_energy": 74,
+      "samples": 256,
+      "scope": "Sampled centered activation covariance; not full learned-weight rank."
+    }
+  },
+  "status": "PASS",
+  "without_aux_native_output_exact": true
+}

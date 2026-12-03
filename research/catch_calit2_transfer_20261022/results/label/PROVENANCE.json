@@ -1,0 +1,126 @@
+{
+  "aggregation_sha256": "bf223f3902c4905bbdff15b148dfcec5a6b3648936960b9b8398085d1ed72ed2",
+  "base_manifest": {
+    "anomalies_test": 74,
+    "anomalies_total": 206,
+    "code_files": {
+      "reproduce.py": "d6965b69b94ba444f72eaf0f7d3cbf7999a4963acfac77bcae07e3a0c81efda9",
+      "test_protocol.py": "86b88e62ce52f12989c80cb8cd1342eb015755791568fe136f0ea39904c30d17",
+      "verify.py": "cc6e0547bbf0569d028301967941dd5ce8660ab9d8b6a39313de5e310f86fd33"
+    },
+    "data_files": {
+      "CalIt2.csv": "2a60825e112d4e80eeaa6aba1e554420db7cd04755e9bb3b7dccd618cd64ff8a",
+      "DETECT_META.csv": "3f12e5cac116aee0839a3664018d610a09e98182e6d9d406bc77cc0e89310570"
+    },
+    "environment_and_paper_batch_difference_disclosed": true,
+    "metadata_row": {
+      "anomaly_rate": "0.040873016",
+      "dataset_name": "CalIt2",
+      "file_name": "CalIt2.csv",
+      "if_univariate": "False",
+      "pattern": "nan",
+      "seasonal": "nan",
+      "shifting": "nan",
+      "size": "large",
+      "stationary": "nan",
+      "test_lens": "2520",
+      "time_steps": "5040",
+      "train_lens": "2520",
+      "trend": "nan",
+      "type_value": "nan"
+    },
+    "numpy": "1.26.4",
+    "paper_reference": {
+      "label_affiliation_f1": 0.835,
+      "score_auroc": 0.838
+    },
+    "protocol_sha256": "f94745295fa8a872b40aec34d197a5e6e73f3295f40fcbc576c79d4ba52fc1f4",
+    "recipes": {
+      "label": {
+        "Mlr": 1e-05,
+        "anomaly_ratio": 3,
+        "auxi_lambda": 0.1,
+        "batch_size": 128,
+        "cf_dim": 4,
+        "d_ff": 256,
+        "d_model": 256,
+        "dc_lambda": 0.1,
+        "e_layers": 3,
+        "head_dim": 32,
+        "lr": 0.0001,
+        "n_heads": 16,
+        "num_epochs": 5,
+        "patch_size": 16,
+        "patch_stride": 8,
+        "seq_len": 192
+      },
+      "score": {
+        "Mlr": 1e-05,
+        "auxi_lambda": 0.1,
+        "batch_size": 128,
+        "cf_dim": 128,
+        "d_ff": 128,
+        "d_model": 128,
+        "dc_lambda": 0.5,
+        "e_layers": 2,
+        "head_dim": 32,
+        "inference_patch_size": 16,
+        "lr": 0.0001,
+        "n_heads": 8,
+        "num_epochs": 10,
+        "patch_size": 16,
+        "patch_stride": 16,
+        "score_lambda": 0.5,
+        "seq_len": 192,
+        "temperature": 0.07
+      }
+    },
+    "reseed_between_fit_and_detect": false,
+    "seed": 2021,
+    "series": "CalIt2.csv",
+    "shape": [
+      5040,
+      3
+    ],
+    "source_commit": "3647c69be5eb56649b072596cf89098e689e20c3",
+    "source_files": {
+      "config/unfixed_detect_label_multi_config.json": "1e711156dc74c83e5efb4742e993d5838ac9e3e2895a7e889e6ebd02ebec306b",
+      "config/unfixed_detect_score_multi_config.json": "1929dc13370d9ad6a3522a82fa0e9eb9d56b58a3fc9aa3c131c1d5cedbc992b5",
+      "scripts/multivariate_detection/detect_label/CalIt2_script/CATCH.sh": "4dbd2d32b22c7db543cf781f47174da56c6477d4dfe9f02d402ccdbbe0b7283e",
+      "scripts/multivariate_detection/detect_score/CalIt2_script/CATCH.sh": "ccf1cfc1a06804bd0c56a47981daa57fcc0f75c815586e33c7dcb4f5eed437f9",
+      "ts_benchmark/baselines/catch/CATCH.py": "6e938febed38a821aa49fb7e46c9a6fb0ab248aa02cf71f5da0eed3075f5510a",
+      "ts_benchmark/baselines/catch/__init__.py": "bee219246dccdeefb37fc3217100c9c6f42d71d72a4ee1e7a4401690b4b84757",
+      "ts_benchmark/baselines/catch/layers/RevIN.py": "254f786f99f37d2e76aecb8329fdfc0c668f5e17a85fe4253b8a3a2340402f7e",
+      "ts_benchmark/baselines/catch/layers/channel_mask.py": "db3eaa0fa686d58ad1c4ffcc9e3015648449524ad7d897fa1ed8b6628480388f",
+      "ts_benchmark/baselines/catch/layers/cross_channel_Transformer.py": "0defcd85e0300a105ff003767ce24fc38164553c78b80a4783b51af7339b519f",
+      "ts_benchmark/baselines/catch/models/CATCH_model.py": "989e33201e822334bb05c4bc9079ac8acd8620ef67666357ca514af3a865fd4f",
+      "ts_benchmark/baselines/catch/models/__init__.py": "b563008435c9a3af02df64d72629663061c0d39ffa1c2f201a4b872d74d97081",
+      "ts_benchmark/baselines/catch/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "ts_benchmark/baselines/catch/utils/ch_discover_loss.py": "370c3a481a7c3c66f687044bd25f4d72b4afb89034ce6f8bd1b9a7a6e3ed3d51",
+      "ts_benchmark/baselines/catch/utils/fre_rec_loss.py": "bd8c4e4481e8bc55c828cbc2629c8945038aea95c669b8ed7589f82fea590f61",
+      "ts_benchmark/baselines/catch/utils/tools.py": "7a9243f756129cf3e1e6f5f1d9416e9be50b39ec6f55a66c4c13047e2ed7e91c",
+      "ts_benchmark/baselines/utils.py": "c1c5e636ef798f33457d34faaf7935d7c714f476cd3fcc1cefaaa75ebd6ed41c",
+      "ts_benchmark/data/utils.py": "f4475f153e4a46acd1da1524b32f750547107a572623a69f696ef917ef8ecdae",
+      "ts_benchmark/evaluation/metrics/classification_metrics_label.py": "265e6f04c9f019fde6a9f51c9f594a984d292c4a2d480a00212af1768f18f898",
+      "ts_benchmark/evaluation/metrics/classification_metrics_score.py": "18479e6941ddec90a83176f36e15f3055091f02525abf0c1643274f1b553c769",
+      "ts_benchmark/evaluation/strategy/anomaly_detect.py": "28af7d03d4db4d56a7ff499c1ee557f0b7912b42b873d5e2b0ae67a2564d6915",
+      "ts_benchmark/utils/data_processing.py": "1ea84879c39fec524636b89c44d590134e60a325e7e3ec6d8424c6081ac437c6",
+      "ts_benchmark/utils/random_utils.py": "b55472368f5e85dc249390c6fad4f9877bdae4e871b1323c2835372343a24da6"
+    },
+    "test_rows": 2520,
+    "torch": "2.14.1+cu130",
+    "train_rows": 2520
+  },
+  "checkpoint_sha256": "377237adba787609164039c46c8e4b3c0e7dd65c1271b47ac59c6b082ef5aa27",
+  "code_sha256": {
+    "common.py": "603ed0bff5a2b7b895e1aaa69d5935db0bfb1b14f01204120a87176a25bf471d",
+    "run_cross.py": "99986be677df812bf9fc10f3d96196f612bd34874582051062b06a1afcf5935e",
+    "verify_cross.py": "e936998ebd3ff621046f659764d62932566a6764319c61ba5ece235465b318f7"
+  },
+  "fusion_sha256": "72a7430b31ed4a1a65dfd364c9501a579519d3cdd257bbf2bfe5a346f5db0662",
+  "new_training_runs": 0,
+  "one_gpu_weight_copy": true,
+  "optimizer_loaded": false,
+  "protocol_sha256": "601afabbd0c9bed0013bee6b6e72e1c41f5a68b7f7b6b0da6dec83c42953c6bc",
+  "source_outputs_sha256": "7d1c017872b0bfff878620483d35da2613cd28c9e9de203f821760e159665ed0"
+}

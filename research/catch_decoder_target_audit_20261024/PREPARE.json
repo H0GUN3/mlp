@@ -1,0 +1,30 @@
+{
+  "alpha": 29.576030650205766,
+  "anomaly_labels_used_for_fit": false,
+  "checkpoint_sha256": "5105b54f13b42b12d15d3b08e70664b48fca6a19d262c95a3148596d766073c4",
+  "fit_seconds": 0.05351411993615329,
+  "new_input_target_fits": 1,
+  "new_neural_training_runs": 0,
+  "parameters": 54220,
+  "protocol_sha256": "a8bcd0fab4a3f900afab7626600047e99be8de0ed68159d20fcd53974cf4c891",
+  "same_cached_h_exact": true,
+  "status": "PASS",
+  "teacher_ridge_reconstructed_exact": true,
+  "test_rows_used_for_fit": 0,
+  "train_examples": 10950,
+  "validation": {
+    "linear": {
+      "input_mse": 0.7290904147689871,
+      "teacher_mse": 0.0019103228938531014
+    },
+    "raw": {
+      "input_mse": 0.3664340864030198,
+      "teacher_mse": 0.3796674811124372
+    },
+    "residual": {
+      "input_mse": 0.715355841538879,
+      "teacher_mse": 0.0003109980008219458
+    }
+  },
+  "validation_examples": 626
+}

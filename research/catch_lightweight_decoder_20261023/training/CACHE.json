@@ -1,0 +1,27 @@
+{
+  "anomaly_labels_used": false,
+  "backbone_latent_exact": true,
+  "cache_sha256": "ce7b34aa7c86a3a25a4fbed4a2645d5962c95e59de648c0e54e5c9786f116e68",
+  "denormalization_exact": true,
+  "protocol_sha256": "e410f11809eefdceeaf0799edcc43e06ca6e477252a9752ea8e9877a37a23e90",
+  "status": "PASS",
+  "teacher_sha256": "377237adba787609164039c46c8e4b3c0e7dd65c1271b47ac59c6b082ef5aa27",
+  "test_rows_used": 0,
+  "train_shape": [
+    10950,
+    92
+  ],
+  "training_raw_rows": [
+    0,
+    2016
+  ],
+  "validation_raw_rows": [
+    2016,
+    2520
+  ],
+  "validation_shape": [
+    626,
+    92
+  ],
+  "wall_seconds": 1.681092520011589
+}

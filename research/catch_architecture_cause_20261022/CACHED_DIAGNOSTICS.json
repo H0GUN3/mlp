@@ -1,0 +1,71 @@
+{
+  "context_coverage_min_max": [
+    1,
+    192
+  ],
+  "event_lengths": [
+    4,
+    11,
+    2,
+    4,
+    7,
+    4,
+    6,
+    4,
+    4,
+    4,
+    4,
+    9,
+    11
+  ],
+  "event_max_length": 11,
+  "fp_distance_to_true_anomaly": {
+    "median": 50.0,
+    "total": 74,
+    "within_31_points": 25
+  },
+  "frequency_addition_decision_effect": {
+    "fp_added": 2,
+    "fp_removed": 3,
+    "mismatches_combined_vs_temporal": 5
+  },
+  "groups": {
+    "FN": {
+      "median_context_relative_std": 0.2337233993654777,
+      "median_context_std": 0.36607681581625073,
+      "median_native_relative_to_context_mean": -0.3589915952546153,
+      "points": 61
+    },
+    "FP": {
+      "median_context_relative_std": 0.20649191703430092,
+      "median_context_std": 0.78417117375536,
+      "median_native_relative_to_context_mean": 0.7594289755973991,
+      "points": 74
+    },
+    "TN": {
+      "median_context_relative_std": 0.3600610532787981,
+      "median_context_std": 0.18639615981916907,
+      "median_native_relative_to_context_mean": -0.02262081964078553,
+      "points": 2348
+    },
+    "TP": {
+      "median_context_relative_std": 0.19552508835769922,
+      "median_context_std": 0.7355330129406272,
+      "median_native_relative_to_context_mean": 0.6838082833369424,
+      "points": 13
+    }
+  },
+  "interpretation": "Descriptive evidence only. No consensus predictor is evaluated or selected here.",
+  "new_neural_runs": 0,
+  "same_window_different_native_draw": {
+    "attribution_limit": "Different random masks and batch execution; not an isolated context-effect test.",
+    "auprc": 0.09645679182971452,
+    "auroc": 0.7612704691609026,
+    "decision_mismatches": 5,
+    "max_score_difference": 0.06044197082519531,
+    "raw_f1": 0.1375,
+    "score_mae": 0.005581794772297144
+  },
+  "status": "CACHED_DIAGNOSTICS_COMPLETE",
+  "window_length": 192
+}

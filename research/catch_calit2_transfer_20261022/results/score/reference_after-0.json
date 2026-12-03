@@ -1,0 +1,24 @@
+{
+  "arm": "reference_after",
+  "file": "reference_after-0.npz",
+  "max_score_difference": 0.0,
+  "metric_delta": {
+    "auprc": 0.0,
+    "auroc": 0.0
+  },
+  "metrics": {
+    "auprc": 0.1133109252293003,
+    "auroc": 0.8373406112572098
+  },
+  "mode": "score",
+  "numerical_pass": true,
+  "numerical_violations": 0,
+  "parameters": 58542880,
+  "peak_allocated_bytes": 255807488,
+  "peak_reserved_bytes": 274726912,
+  "prediction_mismatches": null,
+  "quality_pass": true,
+  "repetition": 0,
+  "sha256": "14ac659b3d41777a2c04be82a41992505a2078b9233d0c375947f39f4e11237a",
+  "wall_seconds": 0.00964261102490127
+}

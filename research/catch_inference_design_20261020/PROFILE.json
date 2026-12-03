@@ -1,0 +1,187 @@
+{
+  "checkpoint_sha256": "c59ef74b8ba45339c426f9eff0ad8cd89e19149aa272f7b54984321e3618cb86",
+  "instrumentation_wall_overhead_ratio": 1.0023357125544496,
+  "notes": [
+    "Two CUDA-event profiles; no new training or model optimization.",
+    "Nested auxiliary/FFT-metric times must not be added to their parents.",
+    "CUDA event times differ from host-inclusive wall time.",
+    "This development-series profile is not a published-dataset accuracy comparison."
+  ],
+  "parameter_groups": {
+    "channel_fusion": 466240,
+    "head_imag": 114444480,
+    "head_real": 114444480,
+    "mask_generator": 608,
+    "total": 229708784
+  },
+  "parameter_shapes": {
+    "frequency_transformer.mlp_head.bias": [
+      256
+    ],
+    "frequency_transformer.mlp_head.weight": [
+      256,
+      64
+    ],
+    "get_i.bias": [
+      256
+    ],
+    "get_i.weight": [
+      256,
+      256
+    ],
+    "get_r.bias": [
+      256
+    ],
+    "get_r.weight": [
+      256,
+      256
+    ],
+    "head_f1.linear1.bias": [
+      6144
+    ],
+    "head_f1.linear1.weight": [
+      6144,
+      6144
+    ],
+    "head_f1.linear2.bias": [
+      6144
+    ],
+    "head_f1.linear2.weight": [
+      6144,
+      6144
+    ],
+    "head_f1.linear3.bias": [
+      6144
+    ],
+    "head_f1.linear3.weight": [
+      6144,
+      6144
+    ],
+    "head_f1.linear4.bias": [
+      192
+    ],
+    "head_f1.linear4.weight": [
+      192,
+      6144
+    ],
+    "head_f2.linear1.bias": [
+      6144
+    ],
+    "head_f2.linear1.weight": [
+      6144,
+      6144
+    ],
+    "head_f2.linear2.bias": [
+      6144
+    ],
+    "head_f2.linear2.weight": [
+      6144,
+      6144
+    ],
+    "head_f2.linear3.bias": [
+      6144
+    ],
+    "head_f2.linear3.weight": [
+      6144,
+      6144
+    ],
+    "head_f2.linear4.bias": [
+      192
+    ],
+    "head_f2.linear4.weight": [
+      192,
+      6144
+    ]
+  },
+  "profiled_arm": "device",
+  "records": [
+    {
+      "max_score_difference": 0.0,
+      "prediction_mismatches": 0,
+      "repetition": 0,
+      "stages": {
+        "aux_loss_nested_in_channel_fusion": {
+          "calls": 9,
+          "gpu_milliseconds": 21.71004819869995
+        },
+        "channel_fusion": {
+          "calls": 3,
+          "gpu_milliseconds": 105.16467094421387
+        },
+        "fft_metric_nested_in_frequency_score": {
+          "calls": 3,
+          "gpu_milliseconds": 4.83327978849411
+        },
+        "frequency_score": {
+          "calls": 3,
+          "gpu_milliseconds": 14.150656342506409
+        },
+        "head_imag": {
+          "calls": 3,
+          "gpu_milliseconds": 70.77683353424072
+        },
+        "head_real": {
+          "calls": 3,
+          "gpu_milliseconds": 62.59510326385498
+        },
+        "mask_generator": {
+          "calls": 3,
+          "gpu_milliseconds": 3.749888062477112
+        },
+        "model": {
+          "calls": 3,
+          "gpu_milliseconds": 246.91013717651367
+        }
+      },
+      "wall_seconds_with_instrumentation": 0.29574780096299946
+    },
+    {
+      "max_score_difference": 0.0,
+      "prediction_mismatches": 0,
+      "repetition": 1,
+      "stages": {
+        "aux_loss_nested_in_channel_fusion": {
+          "calls": 9,
+          "gpu_milliseconds": 21.61663979291916
+        },
+        "channel_fusion": {
+          "calls": 3,
+          "gpu_milliseconds": 105.03167915344238
+        },
+        "fft_metric_nested_in_frequency_score": {
+          "calls": 3,
+          "gpu_milliseconds": 4.828160226345062
+        },
+        "frequency_score": {
+          "calls": 3,
+          "gpu_milliseconds": 14.142624020576477
+        },
+        "head_imag": {
+          "calls": 3,
+          "gpu_milliseconds": 69.26950359344482
+        },
+        "head_real": {
+          "calls": 3,
+          "gpu_milliseconds": 63.335455894470215
+        },
+        "mask_generator": {
+          "calls": 3,
+          "gpu_milliseconds": 3.724287986755371
+        },
+        "model": {
+          "calls": 3,
+          "gpu_milliseconds": 245.90777587890625
+        }
+      },
+      "wall_seconds_with_instrumentation": 0.2929338600952178
+    }
+  ],
+  "scored_points": 28416,
+  "series": "SMD/machine-1-1",
+  "source_commit": "3647c69be5eb56649b072596cf89098e689e20c3",
+  "status": "PASS",
+  "uninstrumented_wall_seconds": [
+    0.2942312250379473,
+    0.29307864897418767
+  ]
+}

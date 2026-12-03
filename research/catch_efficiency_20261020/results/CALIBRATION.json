@@ -1,0 +1,8 @@
+{
+  "not_original_detect_label_policy": true,
+  "percentile": 99.0,
+  "scored_rows": 5568,
+  "source": "original validation-tail detect_score; no test-label access",
+  "threshold": 0.08458335667848586,
+  "validation_rows": 5696
+}

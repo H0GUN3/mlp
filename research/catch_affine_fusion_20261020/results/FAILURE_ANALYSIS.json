@@ -1,0 +1,64 @@
+{
+  "candidate_affiliation": {
+    "f1": 0.8401490474331753,
+    "precision": 0.7243888688840867,
+    "recall": 0.9999440181322727
+  },
+  "candidate_metrics": {
+    "auprc": 0.6188842674551817,
+    "auroc": 0.9572167098530013,
+    "confusion_matrix_tn_fp_fn_tp": [
+      22922,
+      2800,
+      246,
+      2448
+    ],
+    "f1": 0.6164694031730044,
+    "precision": 0.46646341463414637,
+    "recall": 0.9086859688195991
+  },
+  "closest_threshold_margin_at_violations": 0.06757630407810211,
+  "failed_scores_sha256": "579f33a218e99218d61c7c713c5aef89653080c1e5469e25acecb54d62a5685f",
+  "largest_absolute_difference_example": {
+    "fused_score": 6949390.0,
+    "index": 17489,
+    "label": 1,
+    "reference_score": 6949397.0,
+    "violates_tolerance": false
+  },
+  "max_absolute_score_difference": 7.0,
+  "max_difference_at_violations": 0.408203125,
+  "mean_absolute_score_difference": 0.002691891829755633,
+  "metric_differences": {
+    "auprc": -2.440448072515977e-07,
+    "auroc": -2.8862083056857557e-08,
+    "f1": 0.0,
+    "precision": 0.0,
+    "recall": 0.0
+  },
+  "new_inference_runs": 0,
+  "original_score_contract": "FAIL; unchanged rtol=1e-5, atol=1e-6",
+  "performance_comparison": "Not executed after the numerical gate failure.",
+  "prediction_mismatches": 0,
+  "reference_affiliation": {
+    "f1": 0.8401490474331753,
+    "precision": 0.7243888688840867,
+    "recall": 0.9999440181322727
+  },
+  "reference_metrics": {
+    "auprc": 0.6188845114999889,
+    "auroc": 0.9572167387150844,
+    "confusion_matrix_tn_fp_fn_tp": [
+      22922,
+      2800,
+      246,
+      2448
+    ],
+    "f1": 0.6164694031730044,
+    "precision": 0.46646341463414637,
+    "recall": 0.9086859688195991
+  },
+  "scored_points": 28416,
+  "status": "ANALYZED_FAILURE",
+  "tolerance_violations": 139
+}

@@ -1,0 +1,56 @@
+{
+  "instance_statistic_shift_identity": {
+    "max_residual_difference": 1.1102230246251565e-15,
+    "scope": "Generic mathematical toy; trained-model and natural-error relevance still required."
+  },
+  "masked_channel_influence_counterexample": {
+    "blocked_attention_mass": 0.016783487546513286,
+    "head_dim": 32,
+    "output_from_blocked_value": 0.16783487546513287,
+    "strict_mask_output": 0.0
+  },
+  "new_training_runs": 0,
+  "phase_allocation_stability_falsifier": {
+    "input_perturbation": 1e-07,
+    "perturbed_max_allocation": 32.00000320000001,
+    "perturbed_peak_share": 0.9999999999999998,
+    "unperturbed_max_allocation": 1.0,
+    "verdict": "Reject an unqualified stability claim; do not select this allocation on conservation alone."
+  },
+  "sampling_probability_mapping": {
+    "effective_probability": [
+      0.012195121951219518,
+      0.058823529411764705,
+      0.5,
+      0.9411764705882353,
+      0.9878048780487805
+    ],
+    "p": [
+      0.1,
+      0.2,
+      0.5,
+      0.8,
+      0.9
+    ],
+    "scope": "Equivalent to doubled free logits; not itself a proven accuracy defect."
+  },
+  "scope": "mathematical/software probes only",
+  "spectral_euler_identity": {
+    "max_errors": [
+      8.881784197001252e-16,
+      8.881784197001252e-16
+    ],
+    "negative_local_contributions": 122
+  },
+  "uniform_spectral_broadcast": {
+    "impulse_nonzero_points": 1,
+    "nan_points_with_exact_zero_background": 129,
+    "neighbor_score_exact_zero_background": 1.0,
+    "neighbor_score_small_background": 0.9687597751617432,
+    "positive_score_points": 63,
+    "support_start_end": [
+      65,
+      127
+    ]
+  }
+}

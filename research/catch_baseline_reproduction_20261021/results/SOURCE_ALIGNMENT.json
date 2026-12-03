@@ -1,0 +1,7 @@
+{
+  "recipes_match": true,
+  "status": "SOURCE_ALIGNMENT_PASS",
+  "test_anomalies": 74,
+  "test_rows": 2520,
+  "training_reruns": 0
+}

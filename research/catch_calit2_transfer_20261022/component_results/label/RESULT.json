@@ -1,0 +1,78 @@
+{
+  "code_sha256": {
+    "components.py": "912ce42b8cf514eb00367595abf92a1e1ccfd16db8310a5da663b80ce05fb2f9",
+    "test_components.py": "a42015550d19e3d19e6e6d719073c374b119a5b248ca9ae9656836a8d2a411ab",
+    "verify_components.py": "151b0bbdf8f115442f11f2a8fb84af7a440d0b640f99fcf816286c9940199d12"
+  },
+  "component_sha256": "fecf4eb61534e6b76552f30e3c99f2ec0712959dd053d413d0980bc6395f97af",
+  "mode": "label",
+  "new_neural_inference_passes": 1,
+  "new_training_runs": 0,
+  "original_replay_pass": true,
+  "protocol_sha256": "f18579f472b87cb883ca8e9071cf71f6ff3fe064eb21cbaefc8ed3d149e0ca4c",
+  "results": {
+    "combined": {
+      "joint_gain_observed": false,
+      "metric_delta": {
+        "affiliation_f1": 0.0,
+        "auprc": 0.0,
+        "auroc": 0.0,
+        "f1": 0.0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "metrics": {
+        "affiliation_f1": 0.8405977866491765,
+        "auprc": 0.0964261544276437,
+        "auroc": 0.7614693597931538,
+        "f1": 0.1614906832298137,
+        "precision": 0.14942528735632185,
+        "recall": 0.17567567567567569
+      },
+      "threshold_from_scores_only": 3.7136777329444874
+    },
+    "frequency": {
+      "joint_gain_observed": false,
+      "metric_delta": {
+        "affiliation_f1": -0.5068067704571357,
+        "auprc": -0.009775353961600647,
+        "auroc": 0.002726459083777222,
+        "f1": -0.12609245314131812,
+        "precision": -0.09814323607427057,
+        "recall": -0.14864864864864866
+      },
+      "metrics": {
+        "affiliation_f1": 0.33379101619204077,
+        "auprc": 0.08665080046604305,
+        "auroc": 0.764195818876931,
+        "f1": 0.035398230088495575,
+        "precision": 0.05128205128205128,
+        "recall": 0.02702702702702703
+      },
+      "threshold_from_scores_only": 0.26612043172121047
+    },
+    "temporal": {
+      "joint_gain_observed": false,
+      "metric_delta": {
+        "affiliation_f1": 0.002477474643631239,
+        "auprc": 0.0008714544682531383,
+        "auroc": -0.015336677642483032,
+        "f1": -0.0009968560693198458,
+        "precision": -0.001698014629049116,
+        "recall": 0.0
+      },
+      "metrics": {
+        "affiliation_f1": 0.8430752612928077,
+        "auprc": 0.09729760889589684,
+        "auroc": 0.7461326821506707,
+        "f1": 0.16049382716049385,
+        "precision": 0.14772727272727273,
+        "recall": 0.17567567567567569
+      },
+      "threshold_from_scores_only": 3.4732868862152095
+    }
+  },
+  "score_lambda": 0.05,
+  "status": "EXPLORATORY_COMPONENT_AUDIT",
+  "test_labels_used_for_threshold": false
+}

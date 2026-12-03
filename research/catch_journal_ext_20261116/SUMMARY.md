@@ -92,6 +92,8 @@ CATCH(ICLR 2025)는 채널 마스크와 주파수 패치를 쓰는 다변량 시
 | 최대 GPU 할당 메모리 | 3,333.2 MiB | 132.9 MiB (−96.0%) |
 | 이상 점수 Spearman | — | 0.9962 |
 
+논문 최종본은 [CATCH_PAPER_FINAL.pdf](../catch_paper_draft_20261026/CATCH_PAPER_FINAL.pdf)이고, 본문 그림은 [구조도](../catch_paper_draft_20261026/archive/architecture.png), [비용 비교](../catch_paper_draft_20261026/archive/figures/cost-selected-condition3-v5.png), [탐지 성능·모델 크기](../catch_paper_draft_20261026/archive/figures/performance-size-selected-condition3-v5.png)예요. 위 표의 조건별 측정 원본은 [BENCHMARK.log](../catch_decoder_target_audit_20261024/BENCHMARK.log)에 있어요.
+
 이 값은 추론 난수 세 조건 중 네 지표 모두 원본 대비 하락폭 10⁻⁶ 이하인 유일한 조건을 사후 선택한 결과예요. 나머지 두 조건은 기준을 만족하지 못했어요.
 
 ### 4.2 재학습 3시드 재현 게이트 (2026-11-17)
@@ -226,7 +228,22 @@ CATCH(ICLR 2025)는 채널 마스크와 주파수 패치를 쓰는 다변량 시
 4. D3 임계값을 새 자료·새 원본 설정에서 사전 등록한 뒤 전향 검증하는 것이에요. 설계안만 있고 실행하지 않았어요.
 5. 양자화·가지치기·지식 증류 비교군을 같은 조건에서 실행하는 것이에요(현재는 CATCH INT8 참고선만 있어요).
 
-## 8. 관련 문서
+## 8. 재현 방법
+
+시드별 학습 산출물(체크포인트 등 약 27 GB)은 올리지 않았으므로, 아래 순서로 다시 만들어야 해요. 평가한 환경은 Python 3.10.12, PyTorch 2.14.1(CUDA 13.0), NumPy 1.26.4, RTX A6000이에요.
+
+1. CATCH 공식 구현을 `research/catch_efficiency_20261020/vendor/CATCH`에 받아요. 상류 저장소는 <https://github.com/decisionintelligence/CATCH>이고 사용한 커밋은 `3647c69`예요. 의존 패키지는 상류 저장소의 안내를 따라요. 우리 코드는 이 경로를 `sys.path`에 넣어 써요([`code/gate.py`](code/gate.py)).
+2. 자료를 받아요. [`code/fetch_data.py`](code/fetch_data.py)가 TAB 공개 묶음에서 필요한 CSV와 `DETECT_META.csv`만 받아 `data/`에 둬요.
+3. 원본 학습과 CATCH+SLR 적합: `python code/gate.py <자료> <시드>`. 결과는 `runs/<자료>/seed<시드>/`에 쌓여요.
+4. SLR-I 적합: `python code/stage2.py qv <자료> <시드>`. QV-LD는 [`code/qv_paper.py`](code/qv_paper.py)의 `fit`·`measure`, F·A1은 [`code/slr_variants.py`](code/slr_variants.py)예요.
+5. 비용·품질 측정: `python code/measure_h.py <자료> <시드> <arm> harness`를 새 프로세스에서 실행하고, `python code/judge_slr_exec.py`로 `results/SLR_EXEC.json`을 만들어요.
+6. 보조 분석은 [`code/teacherfree.py`](code/teacherfree.py)(교사 없는 비교), [`analysis/slr_check/slr_check.py`](analysis/slr_check/slr_check.py)(D3), `analysis/slr_measure/`(시간 분해·MACs·INT8), `analysis/slr_refmetrics/`(무작위 기준선·VUS-PR)에 있어요.
+
+각 스크립트 첫 주석에 사용법이 있고, 판정 기준과 실행 순서는 [PROTOCOL.md](PROTOCOL.md)의 해당 절을 따라요. 결과 파일은 덮어쓰지 않게 만들어져 있어서, 다시 실행하려면 기존 출력을 옮겨 두어야 해요.
+
+## 9. 관련 문서
+
+- [학회 논문 최종본 PDF](../catch_paper_draft_20261026/CATCH_PAPER_FINAL.pdf)
 
 - [REPORT.md](REPORT.md): 저널 확장 Stage 1·2 최종 보고서(11-17)
 - [PROTOCOL.md](PROTOCOL.md): 모든 실험의 사전 판정 기준

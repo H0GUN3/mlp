@@ -1,0 +1,68 @@
+{
+  "new_training_runs": 0,
+  "results": {
+    "label": {
+      "auprc": 0.0964261544276437,
+      "auroc": 0.7614693597931538,
+      "confusion_tn_fp_fn_tp": [
+        2372,
+        74,
+        61,
+        13
+      ],
+      "events_hit": 9,
+      "f1": 0.1614906832298137,
+      "f1_threshold_headroom_oracle": 0.015276993537863076,
+      "mode": "label",
+      "negative_score_quantiles": [
+        0.5266051590442657,
+        2.3705586194992065,
+        4.682371330261244
+      ],
+      "oracle": {
+        "deployable_result": false,
+        "f1_ceiling": 0.17676767676767677,
+        "precision_at_ceiling": 0.10869565217391304,
+        "recall_at_ceiling": 0.47297297297297297,
+        "test_oracle_only": true,
+        "threshold_exported": false
+      },
+      "positive_score_quantiles": [
+        0.44021474123001103,
+        1.7433351874351501,
+        4.024915051460266
+      ],
+      "precision": 0.14942528735632185,
+      "predicted_positive_points": 87,
+      "recall": 0.17567567567567569,
+      "test_anomaly_fraction": 0.029365079365079365,
+      "true_events": 13
+    },
+    "score": {
+      "auprc": 0.1133109252293003,
+      "auroc": 0.8373406112572098,
+      "mode": "score",
+      "negative_score_quantiles": [
+        1.3705925345420837,
+        3.6079845428466797,
+        5.691511130332947
+      ],
+      "oracle": {
+        "deployable_result": false,
+        "f1_ceiling": 0.18410041841004185,
+        "precision_at_ceiling": 0.10891089108910891,
+        "recall_at_ceiling": 0.5945945945945946,
+        "test_oracle_only": true,
+        "threshold_exported": false
+      },
+      "positive_score_quantiles": [
+        1.7967953920364381,
+        3.1733723878860474,
+        4.804293060302735
+      ],
+      "test_anomaly_fraction": 0.029365079365079365
+    }
+  },
+  "status": "DIAGNOSED_NOT_OPTIMIZED",
+  "test_labels_used_only_for_analysis": true
+}

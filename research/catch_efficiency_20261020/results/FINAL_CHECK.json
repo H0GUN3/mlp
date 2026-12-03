@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "source_commit": "3647c69be5eb56649b072596cf89098e689e20c3",
+  "report_sha256": "71922177cbb6969f58506cd63201cb949e8752e3b3c73a21bf77c5553011ff7c",
+  "verification_sha256": "a12950ba8af8180516e43bba18c9b575695004976b001f66dcfdf1b9afbf3682",
+  "checked_code_files": 5,
+  "report_performance_rows_matched": 3,
+  "paired_full_passes": 9,
+  "scored_points_per_pass": 28416,
+  "prediction_mismatches": 0,
+  "training_inference_verification_monitor": "mon_ZMNXV4HZ8GCVGAGJ",
+  "execution_exit_code": 0,
+  "memory_watch": "mon_XMRZ6T96J7ENM9CB intentionally stopped after completion",
+  "limitation": "One series/configuration/GPU; allocated peak unchanged; no new model-accuracy claim."
+}

@@ -1,0 +1,7 @@
+{
+  "native_seed0_replay_exact": true,
+  "protocol_code_checkpoint_hashes_pass": true,
+  "reconstructed_variant_draws": 9,
+  "source_data_manifest_pass": true,
+  "status": "PASS"
+}

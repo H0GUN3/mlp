@@ -1,0 +1,109 @@
+{
+  "all_quality_pass": true,
+  "modes": {
+    "label": {
+      "break_even_calls": 0.3140033571055867,
+      "candidate_metrics": {
+        "affiliation_f1": 0.8405977866491765,
+        "auprc": 0.0964261544276437,
+        "auroc": 0.7614693597931538,
+        "f1": 0.1614906832298137,
+        "precision": 0.14942528735632185,
+        "recall": 0.17567567567567569
+      },
+      "composition_seconds": 0.07081003196071833,
+      "numerical_pass": true,
+      "performance": {
+        "fused": {
+          "median_seconds": 1.0492355410242453,
+          "parameters": 562242156,
+          "peak_allocated_bytes": 2392336384,
+          "peak_reserved_bytes": 2428502016,
+          "wall_seconds": [
+            1.0492355410242453,
+            1.0494168479926884,
+            1.0490196980535984
+          ]
+        },
+        "reference": {
+          "median_seconds": 1.2749596720095724,
+          "parameters": 837423724,
+          "peak_allocated_bytes": 3495159808,
+          "peak_reserved_bytes": 3552575488,
+          "wall_seconds": [
+            1.2749813019763678,
+            1.2682028280105442,
+            1.2749596720095724
+          ]
+        },
+        "reference_after": {
+          "median_seconds": 1.274742785957642,
+          "parameters": 837423724,
+          "peak_allocated_bytes": 3495159808,
+          "peak_reserved_bytes": 3563061248,
+          "wall_seconds": [
+            1.274742785957642
+          ]
+        }
+      },
+      "quality_pass": true,
+      "reference_drift_percent": -0.017011208800721267,
+      "reference_metrics": {
+        "affiliation_f1": 0.8405977866491765,
+        "auprc": 0.0964261544276437,
+        "auroc": 0.7614693597931538,
+        "f1": 0.1614906832298137
+      }
+    },
+    "score": {
+      "break_even_calls": null,
+      "candidate_metrics": {
+        "auprc": 0.1133109252293003,
+        "auroc": 0.8373406112572098
+      },
+      "composition_seconds": 0.07661343703512102,
+      "numerical_pass": true,
+      "performance": {
+        "fused": {
+          "median_seconds": 0.009694149950519204,
+          "parameters": 49105696,
+          "peak_allocated_bytes": 218058752,
+          "peak_reserved_bytes": 291504128,
+          "wall_seconds": [
+            0.009602903970517218,
+            0.009694149950519204,
+            0.009719453053548932
+          ]
+        },
+        "reference": {
+          "median_seconds": 0.009572488022968173,
+          "parameters": 58542880,
+          "peak_allocated_bytes": 255807488,
+          "peak_reserved_bytes": 274726912,
+          "wall_seconds": [
+            0.010005287011153996,
+            0.009572488022968173,
+            0.00944116897881031
+          ]
+        },
+        "reference_after": {
+          "median_seconds": 0.00964261102490127,
+          "parameters": 58542880,
+          "peak_allocated_bytes": 255807488,
+          "peak_reserved_bytes": 274726912,
+          "wall_seconds": [
+            0.00964261102490127
+          ]
+        }
+      },
+      "quality_pass": true,
+      "reference_drift_percent": 0.732547293502428,
+      "reference_metrics": {
+        "auprc": 0.1133109252293003,
+        "auroc": 0.8373406112572098
+      }
+    }
+  },
+  "new_training_runs": 0,
+  "status": "CROSS_EXECUTION_VERIFIED"
+}

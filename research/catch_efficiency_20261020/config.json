@@ -1,0 +1,22 @@
+{
+  "series": "SMD/machine-1-1",
+  "seed": 0,
+  "cpu_threads": 1,
+  "threshold_percentile": 99.0,
+  "measured_passes": 3,
+  "model_overrides": {
+    "Mlr": 0.00001,
+    "batch_size": 64,
+    "cf_dim": 64,
+    "d_ff": 128,
+    "d_model": 128,
+    "e_layers": 3,
+    "head_dim": 32,
+    "lr": 0.0001,
+    "n_heads": 16,
+    "num_epochs": 5,
+    "patch_size": 8,
+    "patch_stride": 8,
+    "seq_len": 192
+  }
+}

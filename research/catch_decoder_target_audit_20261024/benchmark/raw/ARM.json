@@ -1,0 +1,90 @@
+{
+  "arm": "raw",
+  "conversion": {},
+  "excludes": "file/model loading, fitting, one-time conversion, CUDA initialization, quality metric calculation",
+  "gpu": "NVIDIA RTX A6000",
+  "parameters": 54220,
+  "protocol_sha256": "a8bcd0fab4a3f900afab7626600047e99be8de0ed68159d20fcd53974cf4c891",
+  "records": [
+    {
+      "arm": "raw",
+      "confusion": {
+        "fn": 64,
+        "fp": 79,
+        "tn": 2367,
+        "tp": 10
+      },
+      "cost": {
+        "peak_allocated_bytes": 139388928,
+        "peak_reserved_bytes": 178257920,
+        "seconds": 0.5021420521661639
+      },
+      "draw": 0,
+      "event_hits": 6,
+      "metrics": {
+        "affiliation_f1": 0.7115885525495671,
+        "auprc": 0.06375557074736098,
+        "auroc": 0.6545601202183376,
+        "f1": 0.12269938650306748,
+        "precision": 0.11235955056179775,
+        "recall": 0.13513513513513514
+      },
+      "quality_non_degradation": false,
+      "threshold": 1.6597390806674954
+    },
+    {
+      "arm": "raw",
+      "confusion": {
+        "fn": 64,
+        "fp": 80,
+        "tn": 2366,
+        "tp": 10
+      },
+      "cost": {
+        "peak_allocated_bytes": 139388928,
+        "peak_reserved_bytes": 178257920,
+        "seconds": 0.500900839921087
+      },
+      "draw": 1,
+      "event_hits": 6,
+      "metrics": {
+        "affiliation_f1": 0.7242726912273281,
+        "auprc": 0.06547944805454334,
+        "auroc": 0.6620185189277585,
+        "f1": 0.12195121951219512,
+        "precision": 0.1111111111111111,
+        "recall": 0.13513513513513514
+      },
+      "quality_non_degradation": false,
+      "threshold": 1.6602050006389617
+    },
+    {
+      "arm": "raw",
+      "confusion": {
+        "fn": 65,
+        "fp": 78,
+        "tn": 2368,
+        "tp": 9
+      },
+      "cost": {
+        "peak_allocated_bytes": 139388928,
+        "peak_reserved_bytes": 178257920,
+        "seconds": 0.5074498429894447
+      },
+      "draw": 2,
+      "event_hits": 6,
+      "metrics": {
+        "affiliation_f1": 0.7166896374201107,
+        "auprc": 0.06501297272626663,
+        "auroc": 0.661780955117014,
+        "f1": 0.11180124223602485,
+        "precision": 0.10344827586206896,
+        "recall": 0.12162162162162163
+      },
+      "quality_non_degradation": false,
+      "threshold": 1.6604675829410553
+    }
+  ],
+  "timing_scope": "warm detect_label: test preprocessing, state restore, loaders, calibration and native scoring, threshold, alarms, official padding",
+  "torch_version": "2.14.1+cu130"
+}

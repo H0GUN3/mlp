@@ -1,0 +1,76 @@
+{
+  "arm": "linear",
+  "draw": 0,
+  "native": {
+    "alarm_disagreements": 10,
+    "confusion": {
+      "fn": 62,
+      "fp": 73,
+      "tn": 2373,
+      "tp": 12
+    },
+    "cost": {
+      "aggregation_seconds": 0.009076296002604067,
+      "forward_windows": 4167,
+      "peak_allocated_bytes": 139290624,
+      "seconds": 0.47462974209338427
+    },
+    "event_hits": 9,
+    "metric_delta": {
+      "affiliation_f1": 0.002568671479347584,
+      "auprc": -0.0001664674605438149,
+      "auroc": 0.0005193255397670793,
+      "f1": -0.010547287003398576,
+      "precision": -0.008248816768086559,
+      "recall": -0.013513513513513514
+    },
+    "metrics": {
+      "affiliation_f1": 0.8431664581285241,
+      "auprc": 0.09625968696709988,
+      "auroc": 0.7619886853329209,
+      "f1": 0.15094339622641512,
+      "precision": 0.1411764705882353,
+      "recall": 0.16216216216216217
+    },
+    "quality_non_degradation": false,
+    "score_mae": 0.033842663295590915,
+    "score_max_error": 0.33132457733154297,
+    "threshold": 3.7701268625259394
+  },
+  "v0": {
+    "alarm_disagreements": 9,
+    "confusion": {
+      "fn": 66,
+      "fp": 73,
+      "tn": 2373,
+      "tp": 8
+    },
+    "cost": {
+      "aggregation_seconds": 0.004477384965866804,
+      "forward_windows": 4154,
+      "peak_allocated_bytes": 139290624,
+      "seconds": 0.4645583520177752
+    },
+    "event_hits": 6,
+    "metric_delta": {
+      "affiliation_f1": 0.01218339341598107,
+      "auprc": -0.00012100882610982522,
+      "auroc": -0.0012430664515701295,
+      "f1": 0.0032258064516128976,
+      "precision": 0.0057421762848119395,
+      "recall": 0.0
+    },
+    "metrics": {
+      "affiliation_f1": 0.7643520295376657,
+      "auprc": 0.11131068613773747,
+      "auroc": 0.7914742215641644,
+      "f1": 0.1032258064516129,
+      "precision": 0.09876543209876543,
+      "recall": 0.10810810810810811
+    },
+    "quality_non_degradation": false,
+    "score_mae": 0.015118310826103926,
+    "score_max_error": 0.16480403393507004,
+    "threshold": 3.5749710519032822
+  }
+}

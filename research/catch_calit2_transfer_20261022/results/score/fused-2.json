@@ -1,0 +1,24 @@
+{
+  "arm": "fused",
+  "file": "fused-2.npz",
+  "max_score_difference": 9.5367431640625e-07,
+  "metric_delta": {
+    "auprc": 0.0,
+    "auroc": 0.0
+  },
+  "metrics": {
+    "auprc": 0.1133109252293003,
+    "auroc": 0.8373406112572098
+  },
+  "mode": "score",
+  "numerical_pass": true,
+  "numerical_violations": 0,
+  "parameters": 49105696,
+  "peak_allocated_bytes": 218058752,
+  "peak_reserved_bytes": 291504128,
+  "prediction_mismatches": null,
+  "quality_pass": true,
+  "repetition": 2,
+  "sha256": "3c18fe8c61f80d2747224f23eceb967911dbf09bd0ee058477676e05a80ef535",
+  "wall_seconds": 0.009719453053548932
+}

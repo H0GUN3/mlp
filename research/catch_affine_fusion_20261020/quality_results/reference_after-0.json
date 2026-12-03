@@ -1,0 +1,11 @@
+{
+  "arm": "reference_after",
+  "incremental_peak_bytes": 1260002304,
+  "parameters": 229708784,
+  "peak_allocated_bytes": 2188288000,
+  "peak_reserved_bytes": 3365928960,
+  "repetition": 0,
+  "score_file": "reference_after-0.npz",
+  "score_sha256": "3f2be74336348b17fcb622053d4d62346c5ea63ceb83ffa9457893b657d68488",
+  "wall_seconds": 0.29440773697569966
+}

@@ -1,0 +1,81 @@
+{
+  "archive_bytes": 1990510896,
+  "entries": {
+    "dataset/anomaly_detect/DETECT_META.csv": {
+      "bytes": 213562,
+      "compressed_bytes": 22948,
+      "output": "DETECT_META.csv",
+      "zip_crc32": 4107261717
+    },
+    "dataset/anomaly_detect/data/CalIt2.csv": {
+      "bytes": 316851,
+      "compressed_bytes": 43230,
+      "output": "CalIt2.csv",
+      "zip_crc32": 3959388634
+    }
+  },
+  "requests": [
+    {
+      "bytes": 1,
+      "end": 0,
+      "start": 0
+    },
+    {
+      "bytes": 22,
+      "end": 1990510895,
+      "start": 1990510874
+    },
+    {
+      "bytes": 20,
+      "end": 1990510873,
+      "start": 1990510854
+    },
+    {
+      "bytes": 539828,
+      "end": 1990510873,
+      "start": 1989971046
+    },
+    {
+      "bytes": 30,
+      "end": 431982106,
+      "start": 431982077
+    },
+    {
+      "bytes": 38,
+      "end": 431982144,
+      "start": 431982107
+    },
+    {
+      "bytes": 32,
+      "end": 431982176,
+      "start": 431982145
+    },
+    {
+      "bytes": 43230,
+      "end": 432025406,
+      "start": 431982177
+    },
+    {
+      "bytes": 30,
+      "end": 2113,
+      "start": 2084
+    },
+    {
+      "bytes": 38,
+      "end": 2151,
+      "start": 2114
+    },
+    {
+      "bytes": 32,
+      "end": 2183,
+      "start": 2152
+    },
+    {
+      "bytes": 22948,
+      "end": 25131,
+      "start": 2184
+    }
+  ],
+  "source_url": "https://drive.usercontent.google.com/download?id=1V5BAHWBKU8uih3hE1R7WdF6_crZlIbQT&export=download&confirm=t",
+  "transferred_bytes": 606249
+}

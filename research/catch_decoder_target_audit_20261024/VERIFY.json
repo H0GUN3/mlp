@@ -1,0 +1,8 @@
+{
+  "immutable_files_checked": 73,
+  "matched_feature_score_checks": 12,
+  "metric_and_threshold_checks": 15,
+  "protocol_sha256": "a8bcd0fab4a3f900afab7626600047e99be8de0ed68159d20fcd53974cf4c891",
+  "source_data_manifest_pass": true,
+  "status": "PASS"
+}
