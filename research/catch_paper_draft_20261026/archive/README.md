@@ -26,7 +26,7 @@
 `build_formatted_paper.py`는 설치된 `.venv-eadro`의 문서 처리 패키지로 ODT를 생성하며, LibreOffice가 PDF로 변환한다. 전역 패키지는 변경하지 않았다.
 
 ```sh
-/home/gnho1236/r2/.venv-eadro/bin/python build_formatted_paper.py
+../../../.venv-eadro/bin/python build_formatted_paper.py
 libreoffice -env:UserInstallation=file:///tmp/catch-paper-lo-20261027 --headless --convert-to pdf --outdir . CATCH_PAPER_V4.odt
 ```
 

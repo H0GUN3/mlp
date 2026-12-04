@@ -8,7 +8,7 @@
     "../catch_architecture_cause_20261022",
     "../catch_efficiency_20261020/vendor/CATCH",
     "../catch_efficiency_20261020/vendor/CATCH/ts_benchmark/evaluation/metrics",
-    "/home/gnho1236/.local/lib/python3.10/site-packages"
+    "../../../.local/lib/python3.10/site-packages"
   ],
   "venvPath": "../catch_efficiency_20261020",
   "venv": "environment",

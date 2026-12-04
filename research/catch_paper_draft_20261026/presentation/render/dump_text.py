@@ -1,7 +1,9 @@
+from pathlib import Path
+PRESENTATION = Path(__file__).resolve().parent.parent
 from pptx import Presentation
 import os, time
-p = Presentation('/home/gnho1236/r2/research/catch_paper_draft_20261026/presentation/CATCH_PRESENTATION.pptx')
-print('mtime', time.ctime(os.path.getmtime('/home/gnho1236/r2/research/catch_paper_draft_20261026/presentation/CATCH_PRESENTATION.pptx')))
+p = Presentation(str(PRESENTATION / 'CATCH_PRESENTATION.pptx'))
+print('mtime', time.ctime(os.path.getmtime(str(PRESENTATION / 'CATCH_PRESENTATION.pptx'))))
 for i, s in enumerate(p.slides, 1):
     print(f'=== {i}')
     for sh in s.shapes:

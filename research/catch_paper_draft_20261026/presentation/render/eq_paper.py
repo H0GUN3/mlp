@@ -1,3 +1,5 @@
+from pathlib import Path
+PRESENTATION = Path(__file__).resolve().parent.parent
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -9,5 +11,5 @@ EQ = {
 for k, tex in EQ.items():
     fig = plt.figure(figsize=(0.01, 0.01))
     fig.text(0, 0, tex, fontsize=30, color="#111111")
-    fig.savefig(f"/home/gnho1236/r2/research/catch_paper_draft_20261026/presentation/fig/{k}.png", dpi=300, bbox_inches="tight", pad_inches=0.04, transparent=True)
+    fig.savefig(str(PRESENTATION / "fig" / f"{k}.png"), dpi=300, bbox_inches="tight", pad_inches=0.04, transparent=True)
     print(k)

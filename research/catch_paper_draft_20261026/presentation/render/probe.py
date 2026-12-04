@@ -1,5 +1,7 @@
+from pathlib import Path
+PRESENTATION = Path(__file__).resolve().parent.parent
 from pptx import Presentation
-p=Presentation('/home/gnho1236/r2/research/catch_paper_draft_20261026/presentation/template.pptx')
+p=Presentation(str(PRESENTATION / 'template.pptx'))
 print(p.slide_width/914400, p.slide_height/914400)
 s=list(p.slides)
 for i in (2,9):

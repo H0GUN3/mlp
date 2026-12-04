@@ -3,7 +3,7 @@
   "exclude": ["vendor", "environment", "data", "results"],
   "extraPaths": [
     "vendor/CATCH",
-    "/home/gnho1236/.local/lib/python3.10/site-packages"
+    "../../../.local/lib/python3.10/site-packages"
   ],
   "venvPath": ".",
   "venv": "environment",

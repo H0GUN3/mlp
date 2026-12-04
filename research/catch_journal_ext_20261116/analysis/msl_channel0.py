@@ -1,5 +1,5 @@
 
-import sys; sys.path.insert(0,'/home/gnho1236/r2/research/catch_journal_ext_20261116/code')
+import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'code'))
 import numpy as np
 from gate import load_unit, train_val_split
 f,s=load_unit("MSL"); fit,_=train_val_split(f.iloc[:s].drop(columns="label"),0.8,None); v=fit.values.astype(float)

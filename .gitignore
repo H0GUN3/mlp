@@ -18,6 +18,7 @@
 !research/catch_paper_draft_20261026/archive/architecture.svg
 !research/catch_paper_draft_20261026/archive/figures/*-selected-condition3-v5.*
 research/catch_*/environment/
+!research/catch_journal_ext_20261116/analysis/slr_refmetrics/*/LICENSE*
 # Local tracebacks and absolute-path manifests stay private.
 research/catch_affine_fusion_20261020/results/FAILURE.json
 research/catch_decoder_target_audit_20261024/IMMUTABLE.json
